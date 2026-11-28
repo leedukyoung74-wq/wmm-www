@@ -13,6 +13,19 @@
 <link rel="stylesheet" href="/assets/wmm-font.css">
 <link rel="stylesheet" href="/assets/wmm-main.css?v=b1">
 <style>
+.kit{background:#0A0A0A;color:#fff;padding:120px 0}
+.kit-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
+.kit-pic{margin:0;position:relative}
+.kit-pic img{display:block;width:100%;height:auto;border-radius:6px}
+.kit-pic figcaption{position:absolute;right:12px;bottom:12px;font-size:12px;color:rgba(255,255,255,.75);background:rgba(0,0,0,.45);padding:3px 8px;border-radius:4px}
+.kit-txt h2{font-size:clamp(30px,3.6vw,48px);line-height:1.2;margin:0 0 24px;color:#fff;text-wrap:balance}
+.kit-lead{font-size:18px;line-height:1.75;color:rgba(255,255,255,.82);margin:0 0 36px;max-width:34em}
+.kit-list{margin:0 0 32px;display:grid;gap:22px}
+.kit-list div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding-top:18px;border-top:1px solid rgba(217,181,106,.35)}
+.kit-list dt{color:#D9B56A;font-weight:700}
+.kit-list dd{margin:0;color:rgba(255,255,255,.85)}
+.kit-note{font-size:14px;color:rgba(255,255,255,.6);margin:0}
+@media(max-width:860px){.kit{padding:72px 0}.kit-in{grid-template-columns:1fr;gap:36px}.kit-pic{max-width:460px}.kit-list div{grid-template-columns:90px minmax(0,1fr)}}
 .hero2{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:center}
 .mcard{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.45)}
 .mcard img{display:block;width:100%;height:auto}
@@ -123,6 +136,20 @@ form.req .note{font-size:13.5px;color:var(--muted)}
   </div>
 </section>
 
+<section class="kit" id="kit">
+  <div class="shell kit-in">
+    <figure class="kit-pic"><img src="/membership/membership-tag.webp" alt="가방에 건 WMM 원형 멤버 태그" width="1079" height="1350" loading="lazy"><figcaption>콘셉트 이미지</figcaption></figure>
+    <div class="kit-txt">
+      <h2>멤버라는 표시,<br>늘 곁에 두세요.</h2>
+      <p class="kit-lead">WMM 원형 인장은 유럽·중동·아프리카·아시아를 잇는 네트워크의 표시입니다. 멤버 카드와 멤버 태그로 어디서든 같은 팀임을 알아봅니다.</p>
+      <dl class="kit-list">
+        <div><dt>멤버 카드</dt><dd>검은 바탕에 금색 로고. 멤버십의 얼굴입니다.</dd></div>
+        <div><dt>멤버 태그</dt><dd>가방에 거는 무광 블랙 원형 인장 태그.</dd></div>
+      </dl>
+      <p class="kit-note">실물 제공 대상과 시기는 가입 안내 때 함께 알려 드립니다.</p>
+    </div>
+  </div>
+</section>
 <section class="pad" id="give">
   <div class="shell give">
     <figure><img src="/membership/artism-piano-20261029-photo.webp" alt="피아노 건반 위의 손" loading="lazy" width="1200" height="800"></figure>
@@ -173,6 +200,6 @@ function subj(){return (en?'[WMM membership] ':'[WMM 멤버십 신청] ')+(v('f-
 f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;location.href='mailto:leedukyoung74@gmail.com?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(body());st.textContent=en?'Your email app should open. Press Send there to apply.':'메일 앱이 열리면 보내기를 눌러 주세요. 보내야 접수됩니다.'});
 document.getElementById('copy-btn').addEventListener('click',function(){if(!f.reportValidity())return;var t=subj()+'\n\n'+body();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){st.textContent=en?'Copied. Email it to leedukyoung74@gmail.com.':'복사했습니다. leedukyoung74@gmail.com으로 보내 주세요.'},function(){st.textContent=t})});
 })();
-</script><script src="/membership/en.js?v=4"></script>
+</script><script src="/membership/en.js?v=5"></script>
 </body>
 </html>
