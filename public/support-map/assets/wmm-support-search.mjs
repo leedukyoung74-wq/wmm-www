@@ -80,7 +80,18 @@ function redirectLegacy() {
   const language = new URLSearchParams(window.location.search).get("lang");
   let anchor = window.location.hash.slice(1);
   try { anchor = decodeURIComponent(anchor); } catch {}
-  if (language === "en" || legacyAnchors.has(anchor)) {
+  if (language === "en") {
+    // 영어로 보는 중: 이 페이지(한국 정부지원사업)는 한국어 전용 — 다른 페이지로 보내지 않고 안내만 붙인다.
+    const main = document.querySelector("main") || document.body;
+    if (!document.getElementById("wmm-en-note")) {
+      const n = document.createElement("div");
+      n.id = "wmm-en-note"; n.lang = "en";
+      n.style.cssText = "background:#0A0A0A;color:#fff;padding:14px 20px;font-size:15px;line-height:1.6;text-align:center";
+      n.innerHTML = 'This page covers <b>Korean government support programmes</b> and is in Korean only. Looking for overseas government tenders? <a href="https://radar.wmm-hoa.com/start/en/" style="color:#D9B56A;font-weight:700">Try GOV RADAR free →</a> · <a href="/home-details?lang=en" style="color:#D9B56A;font-weight:700">Company profile →</a>';
+      main.prepend(n);
+    }
+  }
+  if (legacyAnchors.has(anchor)) {
     window.location.replace("/home-details" + window.location.search + window.location.hash);
     return true;
   }
