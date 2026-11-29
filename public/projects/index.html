@@ -84,6 +84,13 @@ form.req .note{font-size:13.5px;color:var(--muted)}
 .hqp-stages b{display:block;font-size:18px;margin-bottom:4px}.hqp-stages span{color:#555;font-size:15px;line-height:1.6}
 .hqp-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
 .hqp-fields div{padding:22px 24px 22px 0;border-top:1px solid #ddd}.hqp-fields b{display:block;font-size:18px;margin-bottom:4px}.hqp-fields span{color:#555;line-height:1.6}
+.hqp-hero .h1s{display:block;font-size:.45em;color:rgba(255,255,255,.8);font-weight:700;margin-top:10px;letter-spacing:0}
+.hqp-cons{display:grid;grid-template-columns:minmax(0,.8fr) auto minmax(0,1.4fr);gap:24px;align-items:stretch;margin:0 0 28px}
+.hqp-cons>div{background:#fff;padding:26px 28px;border-top:3px solid #0A0A0A}.hqp-cons .lead{background:#0A0A0A;color:#fff;border-top-color:#D9B56A}
+.hqp-cons .k{font-weight:700;font-size:20px;margin:0 0 12px}.hqp-cons .lead .k{color:#D9B56A}.hqp-cons ul{margin:0;padding-left:18px;line-height:1.9}
+.hqp-cons ul.two{columns:2;column-gap:28px}.hqp-cons .plus{background:none;border:0;padding:0;align-self:center;font-size:40px;color:#B08A3E;font-weight:700}
+.hqp-flow{list-style:none;margin:0 0 18px;padding:0;display:flex;flex-wrap:wrap;gap:10px;counter-reset:f}
+.hqp-flow li{counter-increment:f;background:#fff;border:1px solid #ddd;border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}.hqp-flow li::before{content:counter(f) ". ";color:#B08A3E}
 .hqp-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .hqp-three div{background:#fff;padding:28px;border-top:3px solid #0A0A0A}.hqp-three div:first-child{border-top-color:#D9B56A}
 .hqp-three .k{font-weight:700;font-size:19px;margin:0 0 10px}.hqp-three p{margin:0 0 14px;line-height:1.7;color:#333}.hqp-three a{font-weight:700;color:#0A0A0A}
@@ -95,7 +102,7 @@ form.req .note{font-size:13.5px;color:var(--muted)}
 .req .consent{display:flex;gap:10px;font-weight:400;font-size:14px;color:var(--muted);align-items:flex-start}
 .req .consent input{width:18px;height:18px;flex:none;margin-top:3px}
 .req .row{display:flex;flex-wrap:wrap;gap:10px}.req .note{font-size:13.5px;color:var(--muted);margin:0}
-@media(max-width:900px){.req{padding:22px}.hqp-stages{grid-template-columns:repeat(2,minmax(0,1fr))}.hqp-fields,.hqp-three,.hqp-two{grid-template-columns:none}.hqp-two{gap:28px}.hqp-sec{padding:70px 0}.hqp-hero{padding:90px 0 70px}.hqp-empty{padding:28px}}
+@media(max-width:900px){.hqp-cons{grid-template-columns:none}.hqp-cons .plus{text-align:center;padding:0}.hqp-cons ul.two{columns:1}.req{padding:22px}.hqp-stages{grid-template-columns:repeat(2,minmax(0,1fr))}.hqp-fields,.hqp-three,.hqp-two{grid-template-columns:none}.hqp-two{gap:28px}.hqp-sec{padding:70px 0}.hqp-hero{padding:90px 0 70px}.hqp-empty{padding:28px}}
 </style></head>
 <body><style id="wmm-gh-css">html body{background-color:#f6f6f5;background-image:url(/images/paper-white-wide.webp);background-size:cover;background-position:center;background-attachment:fixed}@media(max-width:760px){html body{background-image:url(/images/paper-white-tall.webp);background-attachment:scroll;background-size:100% auto;background-repeat:repeat-y}}
 .gh{position:sticky;top:0;z-index:1000;background:#0A0A0A;color:#fff;font-family:"WMM Nexon Lv1","NEXON Lv1 Gothic",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-sizing:border-box;width:100%}
@@ -129,9 +136,9 @@ form.req .note{font-size:13.5px;color:var(--muted)}
 .hub,.sub-hero,section#home.hero,section#home.cover{background-color:#3a3a3a!important;background-image:linear-gradient(rgba(0,0,0,.3),rgba(0,0,0,.3)),url(/images/wmm-paper-gray.webp)!important;background-size:cover!important;background-position:center!important}</style><div class="gh" role="banner"><div class="gh-in"><a class="gh-brand" href="/" aria-label="WMM 메인 홈"><img src="/images/wmm-logo-white.png" alt="WMM · WORLD MAKING MEMBERS" width="41" height="40"><span>WORLD MAKING MEMBERS</span></a><nav class="gh-nav" aria-label="주 메뉴"><a href="/"><span data-gh-ko="WMM 홈" data-gh-en="WMM home">WMM 홈</span></a><a href="/home"><span data-gh-ko="정부지원사업" data-gh-en="Government support">정부지원사업</span></a><a href="/home-details?lang=ko"><span data-gh-ko="회사소개서" data-gh-en="Company profile">회사소개서</span></a><a href="/business-studio/"><span data-gh-ko="비즈니스 스튜디오" data-gh-en="Business Studio">비즈니스 스튜디오</span></a><a href="/membership/"><span data-gh-ko="멤버십" data-gh-en="Membership">멤버십</span></a><a href="https://radar.wmm-hoa.com/ko/account/?auth=signup" target="_blank" rel="noopener"><span data-gh-ko="GOV RADAR" data-gh-en="GOV RADAR">GOV RADAR</span></a></nav><div class="gh-act"><div class="gh-lang" aria-label="언어 / Language"><a data-l="ko" lang="ko" href="/projects/?lang=ko">한국어</a><a data-l="en" lang="en" href="/projects/?lang=en">EN</a></div><a class="gh-cta" href="/home#request"><span data-gh-ko="상담 신청" data-gh-en="Contact us">상담 신청</span></a></div></div><nav class="gh-mnav" aria-label="모바일 메뉴"><a href="/"><span data-gh-ko="WMM 홈" data-gh-en="WMM home">WMM 홈</span></a><a href="/home"><span data-gh-ko="정부지원사업" data-gh-en="Government support">정부지원사업</span></a><a href="/home-details?lang=ko"><span data-gh-ko="회사소개서" data-gh-en="Company profile">회사소개서</span></a><a href="/business-studio/"><span data-gh-ko="비즈니스 스튜디오" data-gh-en="Business Studio">비즈니스 스튜디오</span></a><a href="/membership/"><span data-gh-ko="멤버십" data-gh-en="Membership">멤버십</span></a><a href="https://radar.wmm-hoa.com/ko/account/?auth=signup" target="_blank" rel="noopener"><span data-gh-ko="GOV RADAR" data-gh-en="GOV RADAR">GOV RADAR</span></a></nav></div><main>
 <section class="hqp-hero" aria-labelledby="hqp-h1">
   <div class="shell">
-    <p class="name">WMM HQ PROJECTS</p>
-    <h1 id="hqp-h1">WMM이 직접 추진하는 사업</h1>
-    <p class="lead">WMM 본사가 직접 발굴·기획하고 해외 파트너와 함께 추진하는 사업입니다. 고객의 일을 맡아 만드는 Business Studio와 달리, 여기서는 WMM이 주체가 되어 함께할 기업·기관·전문가를 찾습니다.</p>
+    <p class="name">WMM HQ PROJECTS · WMM + CONSORTIUM</p>
+    <h1 id="hqp-h1">WMM + 컨소시엄<br><small class="h1s">WMM이 직접 추진하는 사업</small></h1>
+    <p class="lead">WMM 본사가 사업을 발굴·기획·총괄하고, 기업·대학·기관·전문가가 컨소시엄으로 역할을 나눠 함께 추진합니다. 고객의 일을 맡아 만드는 Business Studio와 달리, 여기서는 WMM이 주체가 되어 함께할 파트너를 찾습니다.</p>
     <span class="status">공개 준비 중 — 대표 승인을 거친 프로젝트부터 게시합니다</span>
   </div>
 </section>
@@ -146,7 +153,22 @@ form.req .note{font-size:13.5px;color:var(--muted)}
   </div>
 </section>
 
-<section class="hqp-sec tone" id="stages">
+<section class="hqp-sec tone" id="consortium">
+  <div class="shell">
+    <h2>WMM + 컨소시엄 — 이렇게 함께합니다</h2>
+    <p class="intro">한 회사가 모든 것을 할 수 없는 해외 정부·국제기구 사업은 컨소시엄으로 준비합니다. WMM이 앞에서 기획과 총괄을 맡고, 참여 기관이 각자 잘하는 역할을 맡습니다.</p>
+    <div class="hqp-cons">
+      <div class="lead"><p class="k">WMM</p><ul><li>사업 발굴·기획</li><li>컨소시엄 구성과 총괄(PMO)</li><li>제안서·영문 서류 작성</li><li>해외 네트워크 연결(GCSME 한국지사)</li></ul></div>
+      <div class="plus">+</div>
+      <div><p class="k">컨소시엄 참여</p><ul class="two"><li>기업 — 기술·제품 공급, 공동 입찰</li><li>대학·연구기관 — 공동 연구·검증</li><li>전문가 — 자문·기술 검토</li><li>금융기관 — 재원 검토</li><li>정부·공공기관 — 정책 수요 공유</li><li>현지 파트너 — 현장 수행</li></ul></div>
+    </div>
+    <ol class="hqp-flow"><li>관심 등록</li><li>자격 확인(영업일 5일 이내)</li><li>프로젝트별 역할 협의</li><li>역할·비용·성과 배분은 개별 계약</li></ol>
+    <p class="hqp-note">관심 등록은 법적 구속력이 없습니다. 참여 기관 이름은 확인과 서면 동의를 마친 뒤에만 공개합니다.</p>
+    <p><a class="btn btn-ink" href="https://radar.wmm-hoa.com/ko/consortium/" target="_blank" rel="noopener">컨소시엄 참여 등록 ↗</a> <a class="btn btn-line-ink" href="#contact">프로젝트 협력 문의</a></p>
+  </div>
+</section>
+
+<section class="hqp-sec" id="stages">
   <div class="shell">
     <h2>진행 단계는 증빙으로만 표시합니다</h2>
     <p class="intro">각 프로젝트에는 확인된 단계 하나만 붙입니다. 업무협약(MOU)을 계약이나 투자 확정으로 쓰지 않고, 확인되지 않은 실적·파트너·금액은 올리지 않습니다.</p>
@@ -154,7 +176,7 @@ form.req .note{font-size:13.5px;color:var(--muted)}
   </div>
 </section>
 
-<section class="hqp-sec" id="fields">
+<section class="hqp-sec tone" id="fields">
   <div class="shell">
     <h2>관심 분야</h2>
     <p class="intro">WMM이 사업을 찾고 있는 분야입니다. 진행 중인 사업 목록이 아닙니다.</p>
@@ -162,7 +184,7 @@ form.req .note{font-size:13.5px;color:var(--muted)}
   </div>
 </section>
 
-<section class="hqp-sec tone" id="compare">
+<section class="hqp-sec" id="compare">
   <div class="shell">
     <h2>세 가지는 서로 다릅니다</h2>
     <div class="hqp-three">
@@ -204,6 +226,6 @@ function subj(){return (en?'[WMM HQ project partnership] ':'[WMM 본사 프로�
 f.addEventListener('submit',function(e){e.preventDefault();if(!f.reportValidity())return;location.href='mailto:'+['leedukyoung74','gmail.com'].join('@')+'?subject='+encodeURIComponent(subj())+'&body='+encodeURIComponent(body());st.textContent=en?'Your email app should open. Please press send there.':'메일 앱이 열리면 보내기를 눌러 주세요.'});
 document.getElementById('h-copy').addEventListener('click',function(){if(!f.reportValidity())return;var x=subj()+'\n\n'+body();(navigator.clipboard?navigator.clipboard.writeText(x):Promise.reject()).then(function(){st.textContent=en?'Copied. Paste it into an email to us.':'복사했습니다. 이메일에 붙여 보내 주세요.'},function(){st.textContent=en?'Copy failed. Please select the text manually.':'복사하지 못했습니다. 직접 선택해 복사해 주세요.'})});
 })();
-</script><script src="/projects/en.js?v=1"></script>
+</script><script src="/projects/en.js?v=2"></script>
 </body>
 </html>
