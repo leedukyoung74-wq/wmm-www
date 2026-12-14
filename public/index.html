@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/images/wmm-icon-180.png">
 <script>
 // 예전 주소(www.wmm-hoa.com/#request 등)로 들어오면 기존 홈페이지의 그 위치로 (이 페이지 안의 위치는 제외)
-(function(){var h=location.hash,own=["#letter","#gcsme","#network","#hist-h","#wmm-global-history"];if(h&&h.length>1&&own.indexOf(h)<0){location.replace("/home.html"+location.search+h)}})();
+(function(){var h=location.hash,own=["#letter","#gcsme","#network","#hist-h","#wmm-global-history","#wmm-history-2018","#wmm-history-2020","#wmm-history-2021","#wmm-history-2024","#wmm-history-2025","#wmm-history-2026"];if(h&&h.length>1&&own.indexOf(h)<0){location.replace("/home.html"+location.search+h)}})();
 </script>
 <link rel="stylesheet" href="/assets/wmm-font.css">
 <link rel="stylesheet" href="/assets/wmm-main.css?v=b2">
@@ -61,6 +61,43 @@
 .wmm-history-link{display:inline-block;margin:24px 0 0 32px;padding:10px 14px;color:#fff;background:#142338;border-bottom:2px solid #bfa16a;border-radius:5px;text-decoration:none;font-weight:700}
 .wmm-history-link:focus-visible{outline:2px solid #142338;outline-offset:3px}
 @media(min-width:1201px) and (max-width:1360px){html[lang=en] .gh-in{gap:14px}html[lang=en] .gh-nav{gap:12px;font-size:14px}}
+
+.wmm-history-pro{--history-ink:#111111;--history-panel:#1a1917;--history-line:#4e4535;--history-gold:#e3bd73;--history-muted:#d5cbb9;background:var(--history-ink);color:#f6f2e9}
+.wmm-history-pro .wmm-h-intro{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:center;margin-bottom:34px}
+#wmm-global-history.wmm-history-pro .head{margin:0 0 18px;gap:8px}
+.wmm-history-pro .head h2{color:#f6f2e9;font-size:clamp(38px,5.6vw,70px);letter-spacing:-.05em;line-height:1.14}
+.wmm-history-pro .head p{font-size:clamp(16px,2vw,23px);color:var(--history-gold);font-weight:700}
+.wmm-history-pro .wmm-history-description{margin:0;padding:0;border:0;background:transparent;color:var(--history-muted);font-size:clamp(14px,1.3vw,17px)}
+.wmm-h-intro-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:22px}
+.wmm-h-primary,.wmm-h-outline{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--history-gold);border-radius:4px;text-decoration:none;color:var(--history-gold);font-weight:700;line-height:1.45}
+.wmm-h-primary{color:#12100c;background:var(--history-gold)}
+.wmm-h-primary:focus-visible,.wmm-h-outline:focus-visible,.wmm-h-year-links a:focus-visible,.wmm-h-event a:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.wmm-h-portraits{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wmm-h-portraits figure{margin:0;border:1px solid var(--history-line);border-radius:5px;overflow:hidden;background:var(--history-panel)}
+.wmm-h-portraits img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:center}
+.wmm-h-portraits img[src*="ceo-lee"]{object-position:center top}
+#wmm-global-history.wmm-history-pro{scroll-margin-top:72px;padding-block:clamp(45px,6vw,82px)}
+@media(max-width:1200px){#wmm-global-history.wmm-history-pro{scroll-margin-top:112px}}
+.wmm-h-portraits figcaption{display:grid;gap:3px;padding:10px 12px;color:var(--history-muted);font-size:12px}
+.wmm-h-portraits figcaption b{color:var(--history-gold);font-size:15px}
+.wmm-h-year-links{display:flex;gap:8px;flex-wrap:wrap;padding:15px 0;border-block:1px solid var(--history-line)}
+.wmm-h-year-links a{min-width:55px;min-height:42px;display:grid;place-items:center;padding:6px 8px;border-radius:4px;background:var(--history-panel);color:var(--history-gold);font-weight:700;text-decoration:none}
+.wmm-h-year{display:grid;grid-template-columns:110px minmax(0,1fr);gap:22px;padding-block:27px;scroll-margin-top:120px;border-bottom:1px solid var(--history-line)}
+.wmm-h-year h3{margin:0;color:var(--history-gold);font-size:clamp(26px,3.4vw,40px);line-height:1.12;white-space:nowrap}
+.wmm-h-year ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wmm-h-event{display:grid;grid-template-columns:minmax(86px,110px) minmax(0,1fr);gap:14px;padding:15px 16px;background:var(--history-panel);border-left:2px solid #a17d41;border-radius:4px}
+.wmm-h-event-date{color:var(--history-gold);font-size:13px;font-weight:700}
+.wmm-h-event-meta{display:flex;flex-wrap:wrap;gap:7px;color:#d8ba84;font-size:12px;line-height:1.5}
+.wmm-h-event h4,.wmm-h-research h4{color:#f6f2e9;margin:4px 0;font-size:clamp(16px,1.8vw,21px);line-height:1.35}
+.wmm-h-event h4 a{color:inherit;text-decoration:underline;text-decoration-color:#77603e;text-underline-offset:4px}
+.wmm-h-event p,.wmm-h-research p{margin:0;color:var(--history-muted);font-size:14px;line-height:1.6}
+.wmm-h-research{margin-top:36px}.wmm-h-research h3{color:#f6f2e9;margin:0 0 16px;font-size:clamp(23px,3vw,33px)}
+.wmm-h-research>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.wmm-h-research article{padding:16px;border:1px solid var(--history-line);border-radius:5px;background:var(--history-panel)}
+.wmm-h-research article>span{color:var(--history-gold);font-size:13px;font-weight:700}
+.wmm-h-full{margin-top:20px}
+@media(max-width:760px){.wmm-history-pro .wmm-h-intro{grid-template-columns:1fr;gap:24px}.wmm-h-portraits{max-width:430px}.wmm-h-year{grid-template-columns:1fr;gap:14px}}
+@media(max-width:620px){.wmm-h-research>div,.wmm-h-event{grid-template-columns:1fr}.wmm-h-event{gap:6px;padding:12px 14px}}
 </style><div class="gh" role="banner"><div class="gh-in"><a class="gh-brand" href="/" aria-label="WMM 메인 홈"><img src="/images/wmm-logo-white.png" alt="WMM · WORLD MAKING MEMBERS" width="41" height="40"><span>WORLD MAKING MEMBERS</span></a><nav class="gh-nav" aria-label="주 메뉴"><a href="/" class="on"><span data-gh-ko="WMM 홈" data-gh-en="WMM home">WMM 홈</span></a><a href="/home"><span data-gh-ko="한국 정부지원사업" data-gh-en="Korean government support">한국 정부지원사업</span></a><a href="/home-details?lang=ko"><span data-gh-ko="회사소개서" data-gh-en="Company profile">회사소개서</span></a><a href="/business-studio/"><span data-gh-ko="비즈니스 스튜디오" data-gh-en="Business Studio">비즈니스 스튜디오</span></a><a href="/membership/"><span data-gh-ko="멤버십" data-gh-en="Membership">멤버십</span></a><a href="https://radar.wmm-hoa.com/start/" target="_blank" rel="noopener"><span data-gh-ko="GOV RADAR" data-gh-en="GOV RADAR">GOV RADAR</span></a><a href="#wmm-global-history"><span data-gh-ko="걸어온 길" data-gh-en="Our history">걸어온 길</span></a></nav><div class="gh-act"><div class="gh-lang" aria-label="언어 / Language"><a data-l="ko" lang="ko" href="/">한국어</a><a data-l="en" lang="en" href="/?lang=en">EN</a></div><a class="gh-cta" href="/home#request"><span data-gh-ko="상담 신청" data-gh-en="Contact us">상담 신청</span></a></div></div><nav class="gh-mnav" aria-label="모바일 메뉴"><a href="/" class="on"><span data-gh-ko="WMM 홈" data-gh-en="WMM home">WMM 홈</span></a><a href="/home"><span data-gh-ko="한국 정부지원사업" data-gh-en="Korean government support">한국 정부지원사업</span></a><a href="/home-details?lang=ko"><span data-gh-ko="회사소개서" data-gh-en="Company profile">회사소개서</span></a><a href="/business-studio/"><span data-gh-ko="비즈니스 스튜디오" data-gh-en="Business Studio">비즈니스 스튜디오</span></a><a href="/membership/"><span data-gh-ko="멤버십" data-gh-en="Membership">멤버십</span></a><a href="https://radar.wmm-hoa.com/start/" target="_blank" rel="noopener"><span data-gh-ko="GOV RADAR" data-gh-en="GOV RADAR">GOV RADAR</span></a><a href="#wmm-global-history"><span data-gh-ko="걸어온 길" data-gh-en="Our history">걸어온 길</span></a></nav></div>
 
 
@@ -190,27 +227,202 @@
   </div>
 </section>
 
-<section class="hist pad" id="wmm-global-history" aria-labelledby="hist-h">
+<section class="hist pad wmm-history-pro" id="wmm-global-history" aria-labelledby="hist-h">
   <div class="shell">
-    <div class="head"><h2 id="hist-h" data-gh-ko="걸어온 길" data-gh-en="Our history">걸어온 길</h2><p data-gh-ko="작은 시작에서 더 넓은 세계로, 새로운 가능성을 만들어 왔습니다." data-gh-en="From a small beginning, we have reached further and opened up new possibilities.">작은 시작에서 더 넓은 세계로, 새로운 가능성을 만들어 왔습니다.</p></div>
-    <div class="wmm-history-description">
+    <div class="wmm-h-intro">
+      <div class="wmm-h-intro-main"><div class="head"><h2 id="hist-h" data-gh-ko="걸어온 길" data-gh-en="Our history">걸어온 길</h2><p data-gh-ko="작은 시작에서 더 넓은 세계로, 새로운 가능성을 만들어 왔습니다." data-gh-en="From a small beginning, we have reached further and opened up new possibilities.">작은 시작에서 더 넓은 세계로, 새로운 가능성을 만들어 왔습니다.</p></div>
+        <div class="wmm-history-description">
       <p data-gh-ko="2018년 서울에서 설립된 WMM(World Making Members)은 국내외 기업 및 기관과의 교류를 통해 글로벌 협력의 기반을 다져 왔습니다. 2020~2021년 KCUI 활동을 통해 형성된 국제 협력 네트워크는 이후 GCSME 관련 활동으로 이어졌으며, 다양한 분야의 조사·협의·사업 제안을 통해 새로운 비즈니스 기회와 국제 협력의 가능성을 모색해 왔습니다." data-gh-en="Founded in Seoul in 2018, WMM (World Making Members) has built a foundation for global cooperation through its work with companies and institutions in Korea and abroad. The international network formed through KCUI activities in 2020–2021 continued through later GCSME-related work. Research, discussions and project proposals across a range of sectors have helped WMM explore new business opportunities and ways to work together internationally.">2018년 서울에서 설립된 WMM(World Making Members)은 국내외 기업 및 기관과의 교류를 통해 글로벌 협력의 기반을 다져 왔습니다. 2020~2021년 KCUI 활동을 통해 형성된 국제 협력 네트워크는 이후 GCSME 관련 활동으로 이어졌으며, 다양한 분야의 조사·협의·사업 제안을 통해 새로운 비즈니스 기회와 국제 협력의 가능성을 모색해 왔습니다.</p>
       <p data-gh-ko="WMM이 걸어온 길은 사람과 기업, 국가와 산업을 연결하며 더 나은 미래를 만들어 가는 과정입니다." data-gh-en="Throughout its history, WMM has worked to connect people and businesses, and to bring countries and industries together to build a better future.">WMM이 걸어온 길은 사람과 기업, 국가와 산업을 연결하며 더 나은 미래를 만들어 가는 과정입니다.</p>
     </div>
-    <ol class="time wmm-history-integrated">
-      <li data-history-source="company"><b data-gh-ko="2018" data-gh-en="2018">2018</b><h3 data-gh-ko="WMM(더블유엠엠) 설립" data-gh-en="WMM founded">WMM(더블유엠엠) 설립</h3><p data-gh-ko="서울에서 WMM(더블유엠엠) 법인을 설립했습니다." data-gh-en="WMM was incorporated in Seoul.">서울에서 WMM(더블유엠엠) 법인을 설립했습니다.</p></li>
-      <li class="history-activity" data-history-source="network"><b data-gh-ko="2020.11.28 · 12.02" data-gh-en="28 November and 2 December 2020">2020.11.28 · 12.02</b><h3 data-gh-ko="KCUI 국제 기술·교육 협력 논의" data-gh-en="KCUI technology and training discussions">KCUI 국제 기술·교육 협력 논의</h3><p data-gh-ko="KCUI 단계의 회의 기록에 기술교육·이전과 현지 산업 파트너 연계 구상에 관한 논의가 남아 있습니다." data-gh-en="KCUI meeting records show discussions on training, technology transfer and links with local industry partners.">KCUI 단계의 회의 기록에 기술교육·이전과 현지 산업 파트너 연계 구상에 관한 논의가 남아 있습니다.</p></li>
-      <li class="history-activity" data-history-source="network"><b data-gh-ko="2020.12.15 · 12.17 · 12.19" data-gh-en="15, 17 and 19 December 2020">2020.12.15 · 12.17 · 12.19</b><h3 data-gh-ko="해양·조선 협력 검토" data-gh-en="Marine and shipbuilding discussions">해양·조선 협력 검토</h3><p data-gh-ko="회의 캡처에 해안과 소형 선박 관련 현장 영상 공유, 다자간 회의와 산업 기술 소개가 기록돼 있습니다." data-gh-en="Meeting captures show the sharing of coastal and small-vessel field footage, group discussions and introductions to industrial technology.">회의 캡처에 해안과 소형 선박 관련 현장 영상 공유, 다자간 회의와 산업 기술 소개가 기록돼 있습니다.</p></li>
-      <li class="history-activity" data-history-source="network"><b data-gh-ko="2021.03" data-gh-en="March 2021">2021.03</b><h3 data-gh-ko="국제 부동산 전문가 정보교류" data-gh-en="International real estate information exchange">국제 부동산 전문가 정보교류</h3><p data-gh-ko="3월 17일 GRAS 공문은 KIPS 국제 부동산 전문가 정보교류와 3월 26일 온라인 세미나를 안내합니다." data-gh-en="A GRAS letter dated 17 March describes the KIPS international real estate exchange and announces an online seminar on 26 March.">3월 17일 GRAS 공문은 KIPS 국제 부동산 전문가 정보교류와 3월 26일 온라인 세미나를 안내합니다.</p></li>
-      <li data-history-source="company"><b data-gh-ko="2021. 12" data-gh-en="December 2021">2021. 12</b><h3 data-gh-ko="법인명 변경" data-gh-en="Company name changed">법인명 변경</h3><p data-gh-ko="법인명을 월드메이킹멤버스 주식회사로 변경했습니다." data-gh-en="The company changed its name to World Making Members Co., Ltd.">법인명을 월드메이킹멤버스 주식회사로 변경했습니다.</p></li>
-      <li data-history-source="company"><b data-gh-ko="2024. 05" data-gh-en="May 2024">2024. 05</b><h3 data-gh-ko="통신판매업 신고" data-gh-en="Online retail registration">통신판매업 신고</h3><p data-gh-ko="제2024-서울서초-2185호. 온라인으로 서비스와 자료를 제공하기 시작했습니다." data-gh-en="The company registered for online retail and began offering services and materials online. Registration No. 2024-Seoul Seocho-2185.">제2024-서울서초-2185호. 온라인으로 서비스와 자료를 제공하기 시작했습니다.</p></li>
-      <li class="history-activity" data-history-source="research"><b data-gh-ko="2025.09.10" data-gh-en="10 September 2025">2025.09.10</b><h3 data-gh-ko="수처리·스마트워터 기술기업 조사" data-gh-en="Water and smart-water supplier research">수처리·스마트워터 기술기업 조사</h3><p data-gh-ko="정수·하수·담수화와 센서·계량·누수탐지 등 기술 분야별 국내 협력 후보를 조사했습니다." data-gh-en="Research identified potential Korean partners in water treatment, desalination, sensors, metering and leak detection.">정수·하수·담수화와 센서·계량·누수탐지 등 기술 분야별 국내 협력 후보를 조사했습니다.</p></li>
-      <li data-history-source="company"><b data-gh-ko="2026. 01" data-gh-en="January 2026">2026. 01</b><h3 data-gh-ko="GCSME 영국 본사 한국지사 위임" data-gh-en="GCSME UK headquarters authorises its Korea branch">GCSME 영국 본사 한국지사 위임</h3><p data-gh-ko="GCSME 한국지사를 설립·운영하는 공식 위임을 받았습니다." data-gh-en="GCSME authorised the establishment and operation of its Korea branch.">GCSME 한국지사를 설립·운영하는 공식 위임을 받았습니다.</p><p data-gh-ko="열람본의 1~2쪽과 5쪽에서 한국지사 운영과 WMM의 사업 실행 역할을 확인했습니다. 위임서 원본의 발행일·효력일과 서명은 확인 중입니다." data-gh-en="Pages 1–2 and 5 of the available copies describe the Korea branch and WMM’s role in project execution. The original letter’s issue date, effective date, and signature remain unverified.">열람본의 1~2쪽과 5쪽에서 한국지사 운영과 WMM의 사업 실행 역할을 확인했습니다. 위임서 원본의 발행일·효력일과 서명은 확인 중입니다.</p></li>
-      <li class="history-activity" data-history-source="proposal"><b data-gh-ko="2026.04" data-gh-en="April 2026">2026.04</b><h3 data-gh-ko="사우디아라비아·바레인 산업협력 제안 기획" data-gh-en="Industrial cooperation proposals for Saudi Arabia and Bahrain">사우디아라비아·바레인 산업협력 제안 기획</h3><p data-gh-ko="양국 정책 방향을 바탕으로 20개 산업 분야의 협력과 파일럿을 검토했습니다. 이 범위는 제안 및 검토 분야입니다." data-gh-en="The proposal examined cooperation and potential pilots across 20 sectors in line with the two countries’ policy priorities.">양국 정책 방향을 바탕으로 20개 산업 분야의 협력과 파일럿을 검토했습니다. 이 범위는 제안 및 검토 분야입니다.</p></li>
-      <li data-history-source="company"><b data-gh-ko="2026" data-gh-en="2026">2026</b><h3 data-gh-ko="GOV RADAR 공개" data-gh-en="GOV RADAR goes live">GOV RADAR 공개</h3><p data-gh-ko="193개국 정부 아젠다·입찰·위험 정보를 한곳에서 보는 레이더를 열었습니다." data-gh-en="The radar brought government agendas, tenders and risk information from 193 countries together.">193개국 정부 아젠다·입찰·위험 정보를 한곳에서 보는 레이더를 열었습니다.</p><p data-gh-ko="국가별 정책·조달 정보와 국내 기업의 해외 진출 지원을 연결하는 디지털 서비스 기반입니다." data-gh-en="The platform connects international policy and procurement information with overseas expansion support for Korean businesses.">국가별 정책·조달 정보와 국내 기업의 해외 진출 지원을 연결하는 디지털 서비스 기반입니다.</p></li>
-      <li class="now" data-history-source="company"><b data-gh-ko="2026. 11" data-gh-en="November 2026">2026. 11</b><h3 data-gh-ko="정부지원사업 서비스 시작" data-gh-en="Government support service launched">정부지원사업 서비스 시작</h3><p data-gh-ko="국내·해외 지원사업 검색부터 서류·발표·후속 사업까지 함께하는 서비스를 시작했습니다." data-gh-en="Support for finding programmes, preparing applications and presentations, and following up.">국내·해외 지원사업 검색부터 서류·발표·후속 사업까지 함께하는 서비스를 시작했습니다.</p></li>
-    </ol>
-    <a class="wmm-history-link" href="/global-network/"><span data-gh-ko="글로벌 네트워크 상세 연혁과 증빙 범위 보기" data-gh-en="View the global network timeline and supporting evidence">글로벌 네트워크 상세 연혁과 증빙 범위 보기</span> <span aria-hidden="true">↗</span></a>
+        <div class="wmm-h-intro-links">
+          <a class="wmm-h-primary" href="#wmm-history-2018"><span data-gh-ko="연혁 보기" data-gh-en="Explore the timeline">연혁 보기</span></a>
+          <a class="wmm-h-outline" href="/global-network/"><span data-gh-ko="상세 연혁과 제안 분야" data-gh-en="Detailed history and proposal sectors">상세 연혁과 제안 분야</span></a>
+        </div>
+      </div>
+      <div class="wmm-h-portraits" aria-label="WMM · GCSME">
+<figure><img src="/about/ceo-lee-duk-young.webp" alt="WMM" width="160" height="160" loading="lazy" decoding="async"><figcaption><b>WMM</b><span data-gh-ko="월드메이킹멤버스 대표" data-gh-en="World Making Members CEO">월드메이킹멤버스 대표</span></figcaption></figure>
+<figure><img src="/media/chairman.jpg" alt="GCSME" width="160" height="160" loading="lazy" decoding="async"><figcaption><b>GCSME</b><span data-gh-ko="GCSME 영국 본사 회장" data-gh-en="GCSME UK headquarters chairman">GCSME 영국 본사 회장</span></figcaption></figure>
+      </div>
+    </div>
+    <nav class="wmm-h-year-links" aria-label="연도별 연혁 / History by year"><a href="#wmm-history-2018">2018</a><a href="#wmm-history-2020">2020</a><a href="#wmm-history-2021">2021</a><a href="#wmm-history-2024">2024</a><a href="#wmm-history-2025">2025</a><a href="#wmm-history-2026">2026</a></nav>
+    <div class="wmm-h-years">
+      <section id="wmm-history-2018" class="wmm-h-year" aria-labelledby="wmm-year-2018">
+        <h3 id="wmm-year-2018">2018</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2018" data-gh-en="2018">2018</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="법인 설립" data-gh-en="Incorporation">법인 설립</span><span aria-hidden="true">·</span><span data-gh-ko="대한민국" data-gh-en="Korea">대한민국</span></div>
+              <h4><a href="/global-network/#hpro-2018"><span data-gh-ko="WMM(더블유엠엠) 설립" data-gh-en="WMM founded">WMM(더블유엠엠) 설립</span></a></h4>
+              <p data-gh-ko="서울에서 WMM(더블유엠엠) 법인을 설립했습니다." data-gh-en="WMM was incorporated in Seoul.">서울에서 WMM(더블유엠엠) 법인을 설립했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="wmm-history-2020" class="wmm-h-year" aria-labelledby="wmm-year-2020">
+        <h3 id="wmm-year-2020">2020</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2020.11.28 · 12.02" data-gh-en="28 Nov and 2 Dec">2020.11.28 · 12.02</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="기술협력" data-gh-en="Technical cooperation">기술협력</span><span aria-hidden="true">·</span><span data-gh-ko="KCUI 국제협력" data-gh-en="KCUI international network">KCUI 국제협력</span></div>
+              <h4><a href="/global-network/#hpro-2020-11-12"><span data-gh-ko="KCUI 국제 기술·교육 협력 논의" data-gh-en="KCUI technology and training discussions">KCUI 국제 기술·교육 협력 논의</span></a></h4>
+              <p data-gh-ko="국가별 기술기업과 현지 협력사를 연결하는 기술교육·기술이전 방안을 논의했습니다." data-gh-en="KCUI records describe discussions on training, technology transfer and links between technology companies and local partners.">국가별 기술기업과 현지 협력사를 연결하는 기술교육·기술이전 방안을 논의했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2020.12.15" data-gh-en="15 Dec">2020.12.15</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="국제회의" data-gh-en="International meeting">국제회의</span><span aria-hidden="true">·</span><span data-gh-ko="KCUI 국제협력" data-gh-en="KCUI international network">KCUI 국제협력</span></div>
+              <h4><a href="/global-network/#hpro-2020-12-15"><span data-gh-ko="해양·소형 선박 현장 자료 공유" data-gh-en="Coastal and small-vessel materials shared">해양·소형 선박 현장 자료 공유</span></a></h4>
+              <p data-gh-ko="KCUI 회의에서 해안과 소형 선박 관련 현장 영상을 공유했습니다." data-gh-en="KCUI meeting records show the sharing of coastal and small-vessel field footage.">KCUI 회의에서 해안과 소형 선박 관련 현장 영상을 공유했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2020.12.17" data-gh-en="17 Dec">2020.12.17</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="국제회의" data-gh-en="International meeting">국제회의</span><span aria-hidden="true">·</span><span data-gh-ko="KCUI 국제협력" data-gh-en="KCUI international network">KCUI 국제협력</span></div>
+              <h4><a href="/global-network/#hpro-2020-12-17"><span data-gh-ko="해양·조선 협력 다자간 논의" data-gh-en="Multilateral marine and shipbuilding discussion">해양·조선 협력 다자간 논의</span></a></h4>
+              <p data-gh-ko="해양·조선 부문 협력 방향을 다자간 회의에서 논의했습니다." data-gh-en="A multilateral meeting reviewed possible areas of marine and shipbuilding cooperation.">해양·조선 부문 협력 방향을 다자간 회의에서 논의했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2020.12.19" data-gh-en="19 Dec">2020.12.19</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="국제회의" data-gh-en="International meeting">국제회의</span><span aria-hidden="true">·</span><span data-gh-ko="KCUI 국제협력" data-gh-en="KCUI international network">KCUI 국제협력</span></div>
+              <h4><a href="/global-network/#hpro-2020-12-19"><span data-gh-ko="산업 기술 소개 및 협력 검토" data-gh-en="Industrial technology presentation">산업 기술 소개 및 협력 검토</span></a></h4>
+              <p data-gh-ko="협력 논의를 이어가며 참여자들에게 산업기술을 소개했습니다." data-gh-en="Participants continued the cooperation discussion and reviewed industrial technology presentations.">협력 논의를 이어가며 참여자들에게 산업기술을 소개했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="wmm-history-2021" class="wmm-h-year" aria-labelledby="wmm-year-2021">
+        <h3 id="wmm-year-2021">2021</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2021.03.17" data-gh-en="17 Mar">2021.03.17</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="정보교류" data-gh-en="Information exchange">정보교류</span><span aria-hidden="true">·</span><span data-gh-ko="GRAS · KIPS" data-gh-en="GRAS · KIPS">GRAS · KIPS</span></div>
+              <h4><a href="/global-network/#hpro-2021-03-17"><span data-gh-ko="국제 부동산 전문가 정보교류 안내" data-gh-en="International real estate exchange notice">국제 부동산 전문가 정보교류 안내</span></a></h4>
+              <p data-gh-ko="GRAS 공문에서 KIPS 국제 부동산 전문가 정보교류와 온라인 세미나 일정을 안내했습니다." data-gh-en="A GRAS letter announced the KIPS international real estate information exchange and the associated online seminar.">GRAS 공문에서 KIPS 국제 부동산 전문가 정보교류와 온라인 세미나 일정을 안내했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2021.03.26" data-gh-en="26 Mar">2021.03.26</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="행사 안내" data-gh-en="Event notice">행사 안내</span><span aria-hidden="true">·</span><span data-gh-ko="GRAS · KIPS" data-gh-en="GRAS · KIPS">GRAS · KIPS</span></div>
+              <h4><a href="/global-network/#hpro-2021-03-26"><span data-gh-ko="KIPS 온라인 세미나 일정" data-gh-en="KIPS online seminar scheduled">KIPS 온라인 세미나 일정</span></a></h4>
+              <p data-gh-ko="GRAS 공문이 안내한 KIPS 국제 부동산 온라인 세미나 일정입니다." data-gh-en="The GRAS letter lists this date for the KIPS international real estate online seminar.">GRAS 공문이 안내한 KIPS 국제 부동산 온라인 세미나 일정입니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2021.12" data-gh-en="December">2021.12</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="법인 이력" data-gh-en="Company history">법인 이력</span><span aria-hidden="true">·</span><span data-gh-ko="대한민국" data-gh-en="Korea">대한민국</span></div>
+              <h4><a href="/global-network/#hpro-2021-12"><span data-gh-ko="법인명을 월드메이킹멤버스 주식회사로 변경" data-gh-en="Company renamed World Making Members Co., Ltd.">법인명을 월드메이킹멤버스 주식회사로 변경</span></a></h4>
+              <p data-gh-ko="2018년 설립된 WMM의 법인명을 월드메이킹멤버스 주식회사로 변경했습니다." data-gh-en="WMM, incorporated in 2018, changed its legal name to World Making Members Co., Ltd.">2018년 설립된 WMM의 법인명을 월드메이킹멤버스 주식회사로 변경했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="wmm-history-2024" class="wmm-h-year" aria-labelledby="wmm-year-2024">
+        <h3 id="wmm-year-2024">2024</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2024.05" data-gh-en="May">2024.05</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="사업 등록" data-gh-en="Business registration">사업 등록</span><span aria-hidden="true">·</span><span data-gh-ko="대한민국" data-gh-en="Korea">대한민국</span></div>
+              <h4><a href="/global-network/#hpro-2024-05"><span data-gh-ko="통신판매업 신고" data-gh-en="Online retail registration">통신판매업 신고</span></a></h4>
+              <p data-gh-ko="통신판매업 신고를 마치고 온라인 서비스와 자료 제공을 시작했습니다." data-gh-en="WMM registered for online retail and began providing services and materials online.">통신판매업 신고를 마치고 온라인 서비스와 자료 제공을 시작했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="wmm-history-2025" class="wmm-h-year" aria-labelledby="wmm-year-2025">
+        <h3 id="wmm-year-2025">2025</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2025.09.10" data-gh-en="10 Sep">2025.09.10</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="산업 조사" data-gh-en="Industry research">산업 조사</span><span aria-hidden="true">·</span><span data-gh-ko="대한민국" data-gh-en="Korea">대한민국</span></div>
+              <h4><a href="/global-network/#hpro-2025-09-10"><span data-gh-ko="스마트워터·수처리 공급 기반 조사" data-gh-en="Smart water and water treatment supplier research">스마트워터·수처리 공급 기반 조사</span></a></h4>
+              <p data-gh-ko="정수·하수·담수화와 수질 센서·계량·누수탐지 분야의 국내 협력 후보를 조사했습니다." data-gh-en="The research identified potential Korean suppliers in water treatment, desalination, quality sensors, metering and leak detection.">정수·하수·담수화와 수질 센서·계량·누수탐지 분야의 국내 협력 후보를 조사했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="wmm-history-2026" class="wmm-h-year" aria-labelledby="wmm-year-2026">
+        <h3 id="wmm-year-2026">2026</h3>
+        <ol>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.01" data-gh-en="January">2026.01</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="공식 위임" data-gh-en="Authorisation">공식 위임</span><span aria-hidden="true">·</span><span data-gh-ko="영국 · 대한민국" data-gh-en="United Kingdom · Korea">영국 · 대한민국</span></div>
+              <h4><a href="/global-network/#hpro-2026-01"><span data-gh-ko="GCSME 한국지사 운영 위임 및 WMM 실행 법인 지정" data-gh-en="GCSME Korea branch authorisation and WMM’s implementation role">GCSME 한국지사 운영 위임 및 WMM 실행 법인 지정</span></a></h4>
+              <p data-gh-ko="GCSME 영국 본사는 한국지사 설립·운영을 위임하고 WMM을 한국지사 산업 프로젝트의 주요 실행 법인으로 지정했습니다." data-gh-en="GCSME UK headquarters authorised the establishment and operation of its Korea branch and designated WMM as the principal company for implementing the branch’s industry projects.">GCSME 영국 본사는 한국지사 설립·운영을 위임하고 WMM을 한국지사 산업 프로젝트의 주요 실행 법인으로 지정했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.01.09" data-gh-en="9 Jan">2026.01.09</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="브리핑 자료" data-gh-en="Briefing materials">브리핑 자료</span><span aria-hidden="true">·</span><span data-gh-ko="사우디아라비아" data-gh-en="Saudi Arabia">사우디아라비아</span></div>
+              <h4><a href="/global-network/#hpro-2026-01-09"><span data-gh-ko="사우디아라비아 협력 브리핑 자료" data-gh-en="Saudi Arabia cooperation briefing materials">사우디아라비아 협력 브리핑 자료</span></a></h4>
+              <p data-gh-ko="1월 9일자 브리핑 자료에 GCSME·WFF의 산업 프로젝트와 중소기업 협력 의제를 정리했습니다." data-gh-en="The 9 January briefing materials set out industrial projects and SME cooperation topics for GCSME and WFF.">1월 9일자 브리핑 자료에 GCSME·WFF의 산업 프로젝트와 중소기업 협력 의제를 정리했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.04" data-gh-en="April">2026.04</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="협력 제안" data-gh-en="Cooperation proposal">협력 제안</span><span aria-hidden="true">·</span><span data-gh-ko="사우디아라비아" data-gh-en="Saudi Arabia">사우디아라비아</span></div>
+              <h4><a href="/global-network/#hpro-2026-04-sa"><span data-gh-ko="사우디아라비아 산업협력 기획" data-gh-en="Saudi Arabia industry cooperation proposal">사우디아라비아 산업협력 기획</span></a></h4>
+              <p data-gh-ko="Vision 2030과 산업·물류 정책 방향을 바탕으로 산업협력과 파일럿 제안의 범위를 정리했습니다." data-gh-en="The proposal outlines potential industry cooperation and pilot projects aligned with Vision 2030 and national industry and logistics priorities.">Vision 2030과 산업·물류 정책 방향을 바탕으로 산업협력과 파일럿 제안의 범위를 정리했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.04" data-gh-en="April">2026.04</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="협력 제안" data-gh-en="Cooperation proposal">협력 제안</span><span aria-hidden="true">·</span><span data-gh-ko="바레인" data-gh-en="Bahrain">바레인</span></div>
+              <h4><a href="/global-network/#hpro-2026-04-bh"><span data-gh-ko="바레인 산업협력 기획" data-gh-en="Bahrain industry cooperation proposal">바레인 산업협력 기획</span></a></h4>
+              <p data-gh-ko="Economic Vision 2030과 정부 프로그램을 바탕으로 산업별 협력 모델을 제안했습니다." data-gh-en="Industry cooperation models were proposed in line with Bahrain’s Economic Vision 2030 and government programme.">Economic Vision 2030과 정부 프로그램을 바탕으로 산업별 협력 모델을 제안했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026" data-gh-en="2026">2026</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="서비스 공개" data-gh-en="Service launch">서비스 공개</span><span aria-hidden="true">·</span><span data-gh-ko="WMM 디지털 서비스" data-gh-en="WMM digital services">WMM 디지털 서비스</span></div>
+              <h4><a href="/global-network/#hpro-2026-gov"><span data-gh-ko="GOV RADAR 공개" data-gh-en="GOV RADAR launched">GOV RADAR 공개</span></a></h4>
+              <p data-gh-ko="국가별 정책·공공조달·산업 정보를 한곳에서 볼 수 있는 GOV RADAR를 공개했습니다." data-gh-en="WMM launched GOV RADAR to bring country-level policy, procurement and industry information together.">국가별 정책·공공조달·산업 정보를 한곳에서 볼 수 있는 GOV RADAR를 공개했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.11" data-gh-en="November">2026.11</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="서비스 시작" data-gh-en="Service launch">서비스 시작</span><span aria-hidden="true">·</span><span data-gh-ko="WMM 디지털 서비스" data-gh-en="WMM digital services">WMM 디지털 서비스</span></div>
+              <h4><a href="/global-network/#hpro-2026-11"><span data-gh-ko="정부지원사업 서비스 시작" data-gh-en="Government support service launched">정부지원사업 서비스 시작</span></a></h4>
+              <p data-gh-ko="공고 검색부터 자료·발표 준비, 선정 이후 후속 사업까지 지원하는 서비스를 시작했습니다." data-gh-en="WMM launched a service covering programme discovery, application and presentation support, and follow-up after selection.">공고 검색부터 자료·발표 준비, 선정 이후 후속 사업까지 지원하는 서비스를 시작했습니다.</p>
+            </div>
+          </li>
+          <li class="wmm-h-event">
+            <div class="wmm-h-event-date"><span data-gh-ko="2026.12" data-gh-en="December">2026.12</span></div>
+            <div>
+              <div class="wmm-h-event-meta"><span data-gh-ko="시스템 검증" data-gh-en="System verification">시스템 검증</span><span aria-hidden="true">·</span><span data-gh-ko="WMM 통합 운영" data-gh-en="WMM operations">WMM 통합 운영</span></div>
+              <h4><a href="/global-network/#hpro-2026-12"><span data-gh-ko="WMM 통합 운영 도구 연결 시험" data-gh-en="WMM operations integration tested">WMM 통합 운영 도구 연결 시험</span></a></h4>
+              <p data-gh-ko="업무 기록, Windows 실행 및 결과 확인을 연결하는 내부 자동화 도구를 Windows 환경에서 시험했습니다." data-gh-en="WMM tested internal automation connecting work records, Windows execution and results review.">업무 기록, Windows 실행 및 결과 확인을 연결하는 내부 자동화 도구를 Windows 환경에서 시험했습니다.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+    </div>
+    <div class="wmm-h-research">
+      <h3><span data-gh-ko="산업별 검토 자료" data-gh-en="Industry research and proposals">산업별 검토 자료</span></h3>
+      <div>
+      <article><span><span data-gh-ko="UAE" data-gh-en="UAE">UAE</span></span><h4><span data-gh-ko="두바이 의료사업 제안 자료" data-gh-en="Dubai healthcare proposal materials">두바이 의료사업 제안 자료</span></h4><p data-gh-ko="두바이 병원 설립과 의료 프로그램 관련 제안 자료를 분류했습니다." data-gh-en="Source proposals cover hospital development and healthcare programmes in Dubai.">두바이 병원 설립과 의료 프로그램 관련 제안 자료를 분류했습니다.</p></article>
+      <article><span><span data-gh-ko="에너지·전기" data-gh-en="Energy and electrical">에너지·전기</span></span><h4><span data-gh-ko="국내 에너지 기업 조사 자료" data-gh-en="Korean energy supplier research materials">국내 에너지 기업 조사 자료</span></h4><p data-gh-ko="전기·에너지 분야 국내 중소기업 후보와 기술 자료를 검토했습니다." data-gh-en="Research materials cover potential Korean SMEs and technologies in the energy and electrical sectors.">전기·에너지 분야 국내 중소기업 후보와 기술 자료를 검토했습니다.</p></article>
+      <article><span><span data-gh-ko="수처리" data-gh-en="Water">수처리</span></span><h4><span data-gh-ko="스마트워터·수처리 협력 분야" data-gh-en="Smart water and water treatment">스마트워터·수처리 협력 분야</span></h4><p data-gh-ko="수질 관리, 센서·계량, 누수탐지, 수처리 기술을 산업협력 검토 분야로 정리했습니다." data-gh-en="Research identifies water-quality monitoring, metering, leak detection and treatment as areas for industry cooperation.">수질 관리, 센서·계량, 누수탐지, 수처리 기술을 산업협력 검토 분야로 정리했습니다.</p></article>
+      </div>
+    </div>
+    <a class="wmm-h-outline wmm-h-full" href="/global-network/"><span data-gh-ko="중동 20개 산업 제안과 상세 연혁 보기" data-gh-en="Explore 20 Middle East proposal sectors and the detailed history">중동 20개 산업 제안과 상세 연혁 보기</span> <span aria-hidden="true">↗</span></a>
   </div>
 </section>
 
