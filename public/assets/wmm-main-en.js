@@ -34,12 +34,12 @@ var D={"지금 세계에서 일어나는 일 — 실시간":"What is happening i
 "한국 기업이 해외 정부·기관·기업과 만날 때 GCSME 네트워크와 공식레터 절차를 통해 연결을 돕습니다. 실제 과업은 국가별 권한 확인과 별도 계약 범위에 따라 진행합니다.":"We help Korean companies meet foreign governments, institutions and businesses through the GCSME network and its official letter process. Actual work proceeds after authority is confirmed for each country and under a separate contract.",
 "GCSME 영국 본사 ↗":"GCSME UK headquarters ↗","GCSME 한국지사 ↗":"GCSME Korea branch ↗",
 "걸어온 길":"Our story","작게 시작해 하나씩 쌓아 왔습니다.":"We started small and built step by step.",
-"WMM(더블류엠엠) 설립":"WMM founded","서울에서 WMM(더블류엠엠) 법인을 설립했습니다.":"WMM was incorporated in Seoul.",
+"WMM(더블유엠엠) 설립":"WMM founded","서울에서 WMM(더블유엠엠) 법인을 설립했습니다.":"WMM was incorporated in Seoul.",
 "통신판매업 신고":"Mail-order business registration","제2024-서울서초-2185호. 온라인으로 서비스와 자료를 제공하기 시작했습니다.":"No. 2024-Seoul Seocho-2185. We began offering services and materials online.",
 "GCSME 영국 본사 한국지사 위임":"Authorised as GCSME's Korea branch","GCSME 한국지사를 설립·운영하는 공식 위임을 받았습니다.":"Officially authorised to establish and run the GCSME Korea branch.",
 "GOV RADAR 공개":"GOV RADAR launched","193개국 정부 아젠다·입찰·위험 정보를 한곳에서 보는 레이더를 열었습니다.":"Opened a radar showing government agendas, tenders and risks for 193 countries in one place.",
 "정부지원사업 서비스 시작":"Government support service launched","국내·해외 지원사업 검색부터 서류·발표·후속 사업까지 함께하는 서비스를 시작했습니다.":"Launched a service covering Korean and overseas support programmes, from search to documents, pitches and follow-on programmes.",
-"회사 정보":"Company information","회사소개서 PDF":"Company profile (PDF)","상호":"Company","월드메이킹멤버스 주식회사 (WORLD MAKING MEMBERS)":"World Making Members Co., Ltd.","대표":"CEO","업종":"Business","서비스 · 경영컨설팅":"Services · management consulting","설립":"Founded","2018년 · WMM(더블류엠엠)":"2018 · WMM","법인명 변경":"Company name changed","2021년 12월 · 월드메이킹멤버스 주식회사":"December 2021 · World Making Members Co., Ltd.","통신판매업 신고":"Mail-order registration","제2024-서울서초-2185호":"No. 2024-Seoul Seocho-2185","협력":"Partner","GCSME(Global & Commonwealth SME Club) 한국지사":"GCSME (Global & Commonwealth SME Club) Korea branch","이메일":"Email",
+"회사 정보":"Company information","회사소개서 PDF":"Company profile (PDF)","상호":"Company","월드메이킹멤버스 주식회사 (WORLD MAKING MEMBERS)":"World Making Members Co., Ltd.","대표":"CEO","업종":"Business","서비스 · 경영컨설팅":"Services · management consulting","설립":"Founded","2018년 · WMM(더블유엠엠)":"2018 · WMM","법인명 변경":"Company name changed","2021년 12월 · 월드메이킹멤버스 주식회사":"December 2021 · World Making Members Co., Ltd.","통신판매업 신고":"Mail-order registration","제2024-서울서초-2185호":"No. 2024-Seoul Seocho-2185","협력":"Partner","GCSME(Global & Commonwealth SME Club) 한국지사":"GCSME (Global & Commonwealth SME Club) Korea branch","이메일":"Email",
 "월드메이킹멤버스 주식회사":"World Making Members Co., Ltd.","WMM 홈":"WMM home","개인정보 안내":"Privacy","leedukyoung74@gmail.com · 통신판매업신고 제2024-서울서초-2185호":"leedukyoung74@gmail.com · Mail-order registration No. 2024-Seoul Seocho-2185"
 };
 document.documentElement.lang="en";
