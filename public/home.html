@@ -385,7 +385,7 @@
           <a class="link" href="/home-details?lang=ko#request">기존 기업 상담 양식 ↗</a>
         </div>
         <form id="wmm-inquiry" class="ask-form">
-          <fieldset class="local-draft" disabled>
+          <fieldset class="local-draft">
             <label>상담 주제<select name="topic">
               <option>지원사업 찾기·자격 확인</option>
               <option>사업계획서(한글 양식) 작성·검토</option>
@@ -396,11 +396,25 @@
               <option>해외 사업과 영문 자료</option>
               <option>기타 WMM 서비스</option>
             </select></label>
+            <label>회사·기관명 (선택)<input type="text" name="company" maxlength="100" autocomplete="organization"></label>
+            <label>회신받을 이메일<input type="email" name="email" maxlength="254" required autocomplete="email" placeholder="name@example.com"></label>
+            <input type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
             <label>공고와 현재 상황<textarea name="details" rows="5" maxlength="1200" required placeholder="공고 이름(또는 링크), 마감일, 지금 준비된 자료를 적어 주세요."></textarea></label>
-            <div class="row-act"><a class="btn btn-seal" id="inquiry-email" href="mailto:leedukyoung74@gmail.com">이메일로 보내기</a><button class="btn btn-line" type="submit">내용 내려받기</button></div>
-            <p class="note" id="inquiry-status" role="status">이메일 앱이 열리면 내용을 확인하고 직접 보내 주세요.</p>
+            <label style="display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-weight:400;font-size:.92em;line-height:1.55"><input type="checkbox" name="consent" value="yes" required style="width:18px;height:18px;flex:none;margin:3px 0 0"><span>상담 회신을 위해 회사·기관명, 이메일, 문의 내용을 수집하고 상담 종료 후 1년간 보관한 뒤 삭제하는 데 동의합니다. 동의하지 않으면 양식 접수가 제한됩니다. <a href="/business-studio/privacy.html">개인정보·이용 안내</a></span></label>
+            <div class="row-act"><button class="btn btn-seal" type="submit" id="inquiry-send">상담 신청 보내기</button><a class="btn btn-line" id="inquiry-email" href="mailto:leedukyoung74@gmail.com">이메일로 보내기</a></div>
+            <p class="note" id="inquiry-status" role="status">보내 주신 내용은 상담 회신에만 사용합니다. 고객 명단·비밀번호·인증코드는 적지 마세요.</p>
           </fieldset>
         </form>
+        <script>
+        (function(){var f=document.getElementById("wmm-inquiry");if(!f)return;var st=document.getElementById("inquiry-status"),bt=document.getElementById("inquiry-send");
+        var U="https://script.google.com/macros/s/AKfycbyZUjeTBN9yl5Ye8_Nz4eLV9QcUHfAfv6Kvyh7u4x_GApet9NPsuXmy3DT0GZQHhj0AXw/exec";
+        f.addEventListener("submit",function(e){e.preventDefault();if(!f.reportValidity())return;var d=new URLSearchParams();
+          ["topic","details","company","email","hp"].forEach(function(k){d.set(k,(f.elements[k]&&f.elements[k].value)||"")});
+          d.set("consent",f.elements.consent.checked?"yes":"");d.set("site",location.hostname);
+          bt.disabled=true;st.textContent="보내는 중입니다…";
+          fetch(U,{method:"POST",body:d,mode:"no-cors"}).then(function(){f.reset();st.textContent="접수되었습니다. 영업일 기준 2일 안에 적어 주신 이메일로 회신드립니다."})
+          .catch(function(){st.textContent="전송하지 못했습니다. 아래 '이메일로 보내기'를 이용해 주세요."}).finally(function(){bt.disabled=false})})})();
+        </script>
       </div>
     </section>
   </main>
