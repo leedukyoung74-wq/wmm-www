@@ -249,13 +249,7 @@ function start() {
     const data = new FormData(inquiry);
     return { topic: "WMM 상담 문의 - " + data.get("topic"), details: data.get("details").trim() };
   };
-  inquiry.addEventListener("submit", (event) => {
-    event.preventDefault();
-    if (!validateDraft()) return;
-    const { topic, details } = draft();
-    save("WMM-상담-요청-초안.txt", topic + "\r\n\r\n" + details);
-    $("inquiry-status").textContent = "문의 초안 파일 다운로드를 시작했습니다.";
-  });
+  // 제출은 home.html 의 접수 스크립트가 처리한다(동의 후 문의 시트로 전송). 여기서는 파일을 내려받지 않는다.
   $("inquiry-email").addEventListener("click", (event) => {
     if (!validateDraft()) { event.preventDefault(); return; }
     const { topic, details } = draft();
