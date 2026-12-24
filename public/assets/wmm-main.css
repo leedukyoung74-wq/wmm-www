@@ -1,4 +1,4 @@
-:root{--ink:#0A0A0A;--ink2:#161616;--paper:#fff;--tone:#F4F2ED;--line:#E2DED5;--muted:#4E5666;--gold:#B7862C;--gold-l:#D9B56A;color-scheme:light}
+:root{--ink:#0A0A0A;--ink2:#161616;--paper:#fff;--tone:#F4F2ED;--line:#E2DED5;--muted:#4E5666;--gold:#8F661C;--gold-l:#D9B56A;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:"WMM Nexon Lv1","NEXON Lv1 Gothic",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.7;word-break:keep-all;overflow-wrap:break-word}

@@ -1,0 +1,23 @@
+/* WMM 글자 대비 보정 (2026-12-24). 글자색만 바꾼다. 이 파일과 각 쪽의 연결 한 줄을 지우면 이전 상태로 돌아간다. 기준: 보통 글자 4.5:1, 큰 글자 3:1 */
+html .gh-cta:is(:hover,:focus-visible),html .gs-btn:is(:hover,:focus-visible),html .btn-gold:is(:hover,:focus-visible){background:#7A5614}
+html .gf p,html .gf p :is(a,span),html .gf small,html .gf small span{color:#fff!important}
+html .gf p{opacity:.72}html .gf-brand small{opacity:.76}
+/* GOV RADAR 소개 쪽: 흰 바탕에 흰 글자였던 제목·설명 */
+html .radar-copy h1{color:#0A0A0A}html .radar-copy p{color:#4A5568}
+/* 첫 화면 */
+html .hub .quad span{color:rgba(255,255,255,.88)}html .hub .quad .soon{opacity:.92}html .hub .quad h2 small{color:#F3DBA6}
+html #home.cover .toc :is(p,a b){color:#FBF1D8}html #home.cover .toc a{color:#fff}
+html #home.hero .route li span{color:rgba(255,255,255,.8)}
+/* 나머지 쪽 */
+html .wmf-hero .name,html .hqp-hero .name{color:#FBF1D8}
+html .hqp-cons .plus{color:#8F661C}html .wmf-sec figcaption{color:#5A5A5A}
+html .bs-paper .hero .eyebrow{color:#EBCB8B}html #inquiry ::placeholder{color:#666}
+html .doors .step{color:#5D6677}html .doors .main .step{color:#C9D1DD}html .foot .in>span{color:#5D6677}
+html main>nav.steps b{color:#6A6A6A}
+/* 배치 보정 (2026-12-24 대표 지시: 디자인상 문제 되는 것도 고쳐서 적용) */
+@media(min-width:900px){html #heroMap{left:auto;right:0;width:58%}}
+html .hqp-note{margin:0 0 22px}html .hqp-note+p{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+html .start-note{margin-top:28px;line-height:1.7}
+html .radar-media video{mask-image:none;-webkit-mask-image:none;border-radius:24px}
+html header.bar~main .hpro-portraits{margin-bottom:56px}
+html main:has(>nav.steps){max-width:1200px;padding-left:20px;padding-right:20px}
