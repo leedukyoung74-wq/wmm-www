@@ -22,3 +22,10 @@ html .radar-media video{mask-image:none;-webkit-mask-image:none;border-radius:24
 html header.bar~main .hpro-portraits{margin-bottom:56px}
 html main:has(>nav.steps){max-width:1200px;padding-left:20px;padding-right:20px}
 html .radar-media{padding-block:32px}
+/* 누르기 쉬운 크기 (2026-12-24): 모양은 그대로 두고 누르는 자리만 넓힌다 */
+html .gh-lang a{display:inline-flex;align-items:center;min-height:28px;padding-block:0}
+html .gh-mnav>a{display:inline-flex!important;align-items:center;min-height:32px}
+html .gh-nav a{display:inline-flex;align-items:center;min-height:32px}
+html .gf a{display:inline-flex;align-items:center;min-height:28px}
+html .foot a,html main a[target=_blank]:not([class]){display:inline-flex;align-items:center;min-height:28px}
+html .nav a{min-height:28px}
