@@ -21,3 +21,4 @@ html .start-note{margin-top:28px;line-height:1.7}
 html .radar-media video{mask-image:none;-webkit-mask-image:none;border-radius:24px}
 html header.bar~main .hpro-portraits{margin-bottom:56px}
 html main:has(>nav.steps){max-width:1200px;padding-left:20px;padding-right:20px}
+html .radar-media{padding-block:32px}
