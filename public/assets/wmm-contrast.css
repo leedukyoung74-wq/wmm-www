@@ -29,3 +29,5 @@ html .gh-nav a{display:inline-flex;align-items:center;min-height:32px}
 html .gf a{display:inline-flex;align-items:center;min-height:28px}
 html .foot a,html main a[target=_blank]:not([class]){display:inline-flex;align-items:center;min-height:28px}
 html .nav a{min-height:28px}
+/* 휴대폰 메뉴: 오른쪽에 더 있다는 것이 보이게 끝을 흐리고, 끝까지 밀면 마지막 항목이 온전히 보이게 */
+html .gh-mnav{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);padding-right:56px}
