@@ -1,5 +1,5 @@
 /* WMM 정부지원사업 홈 (2026-11-23) — 네이비·화이트 + 직인 빨강 하나 */
-:root{--ink:#0A0A0A;--ink2:#1A1A1A;--text:#0A0A0A;--muted:#4B5567;--line:#DCE1E8;--tone:#F3F5F8;--paper:#fff;--seal:#B7862C;--seal-d:#9C7224;--w:1200px;color-scheme:light}
+:root{--ink:#0A0A0A;--ink2:#1A1A1A;--text:#0A0A0A;--muted:#4B5567;--line:#DCE1E8;--tone:#F3F5F8;--paper:#fff;--seal:#8F661C;--seal-d:#7A5614;--w:1200px;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--text);font-family:"WMM Nexon Lv1","NEXON Lv1 Gothic",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:17px;line-height:1.65;word-break:keep-all;overflow-wrap:break-word}
