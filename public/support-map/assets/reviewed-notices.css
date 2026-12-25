@@ -26,3 +26,5 @@ dd { margin: 0; }
 .footnote { font-size: .88rem; color: #46594d; line-height: 1.65; }
 a:focus-visible { outline: 3px solid #72a06c; outline-offset: 4px; }
 @media (max-width: 650px) { .board ul { grid-template-columns: 1fr; } }
+.notice.closed { background: #f4f6f4; }
+.notice.closed .notice-state { background: #e4e4e2; color: #4a4a48; }
