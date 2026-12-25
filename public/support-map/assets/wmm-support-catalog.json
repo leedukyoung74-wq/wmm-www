@@ -2,6 +2,111 @@
   "checkedOn": "2026-11-23",
   "notices": [
     {
+      "id": "export-voucher-industry-2027",
+      "title": "2027년 수출지원기반활용사업 참여기업 모집 (산업(패키지)바우처)",
+      "region": "전국",
+      "category": "export",
+      "audience": [
+        "business"
+      ],
+      "agency": "산업통상부·KOTRA",
+      "start": "2026-12-21",
+      "end": "2027-01-08",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.motir.go.kr/kor/article/ATCLc01b2801b/71488/view",
+      "summary": "중소·중견기업의 해외진출 경쟁력 강화를 위한 바우처입니다. 접수는 1월 8일 오후 6시까지입니다."
+    },
+    {
+      "id": "export-voucher-urgent-2027-1",
+      "title": "2027년 수출지원기반활용사업 참여기업 모집 (긴급대응바우처 1차)",
+      "region": "전국",
+      "category": "export",
+      "audience": [
+        "business"
+      ],
+      "agency": "산업통상부·KOTRA",
+      "start": "2026-12-21",
+      "end": "2027-01-08",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.exportvoucher.com/portal/board/boardList?bbs_id=1",
+      "summary": "관세·비관세 장벽 등으로 수출에 어려움을 겪는 기업을 위한 바우처입니다. 접수는 1월 8일 오후 6시까지입니다."
+    },
+    {
+      "id": "growth-innovation-2027",
+      "title": "2027년 신성장 분야 혁신기업 육성 참여기업 모집",
+      "region": "전국",
+      "category": "operations",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업진흥공단",
+      "start": "2026-12-07",
+      "end": "2026-12-30",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128288",
+      "summary": "신안보, 제약바이오, 기후테크, K-소비재 분야의 중소기업에 컨설팅과 사업화·금융·수출 등을 지원합니다."
+    },
+    {
+      "id": "smart-factory-2027",
+      "title": "2027년 스마트공장 구축지원사업 모집",
+      "region": "전국",
+      "category": "technology",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2026-12-07",
+      "end": "2027-01-06",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072666&parentSeq=1072666",
+      "summary": "제조 현장의 스마트공장 구축을 지원합니다. 12월 24일에 수정 공고가 나왔으니 최신 공고문을 확인하세요."
+    },
+    {
+      "id": "process-automation-2027",
+      "title": "2027년 제조기반기업 공정자동화 구축 지원사업",
+      "region": "전국",
+      "category": "technology",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2026-12-11",
+      "end": "2027-01-21",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073237&cbIdx=310&streFileNm=517f485b-b41f-462d-b686-dab3e63c0fa4.pdf",
+      "summary": "제조기반기업의 자동화 공정 구축을 지원합니다. 접수는 1월 21일 오후 5시까지이며 공식 원문은 PDF입니다."
+    },
+    {
+      "id": "robot-manufacturing-2027",
+      "title": "2027년도 로봇활용 제조혁신 지원사업",
+      "region": "전국",
+      "category": "technology",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2026-12-11",
+      "end": "2027-01-21",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
+      "summary": "제조 현장의 로봇 도입을 지원합니다. 사업공고 목록에서 공고 제2026-662호를 확인하세요."
+    },
+    {
+      "id": "policy-loan-2027",
+      "title": "2027년도 중소기업 정책자금 융자계획",
+      "region": "전국",
+      "category": "funding",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2027-01-04",
+      "end": "2027-12-31",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
+      "summary": "중소기업 정책자금의 한 해 융자계획입니다. 세부 접수 일정은 사업공고 목록의 공고 제2026-686호에서 확인하세요."
+    },
+    {
       "id": "ddm-venture-academy-11",
       "title": "제11차 DDM 벤처스타트업 아카데미 · 스타트업 마케팅",
       "region": "서울",

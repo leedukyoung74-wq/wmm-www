@@ -12,6 +12,13 @@ export function noticeStatus(notice, today = todayInKorea()) {
   return today > notice.end ? "closed" : "open";
 }
 
+// 공고마다 원문을 확인한 날이 다를 수 있다. 따로 적힌 날이 없으면 자료 묶음의 확인일을 쓴다.
+export function checkedText(found, fallback = "") {
+  const days = [...new Set(found.map((notice) => notice.checkedOn ?? fallback).filter(isDate))].sort();
+  const show = (day) => day.replaceAll("-", ".");
+  return !days.length ? "" : days.length === 1 ? show(days[0]) : show(days[0]) + " – " + show(days.at(-1));
+}
+
 const categoryLabels = {
   funding: "금융·자금", startup: "창업", operations: "경영·판로", export: "수출", training: "교육·고용", technology: "기술"
 };
@@ -165,7 +172,7 @@ function start() {
     if (!catalog) return;
     const filters = Object.fromEntries(new FormData(form));
     const found = findNotices(catalog.notices, { ...filters, query: filters.q });
-    status.textContent = found.length + "건 · 원문 확인일 " + displayDate(catalog.checkedOn);
+    status.textContent = found.length + "건" + (found.length ? " · 원문 확인일 " + checkedText(found, catalog.checkedOn) : "");
     reset.hidden = !filters.q && !filters.audience && !filters.region && !filters.category && filters.status === "open";
     more.hidden = found.length <= shown;
     results.replaceChildren(...found.slice(0, shown).map(noticeCard));
