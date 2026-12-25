@@ -19,7 +19,7 @@ test('every notice has a unique id, an https source and a readable period', () =
 test('status follows the calendar on both sides of a deadline', () => {
   const voucher = catalog.notices.find((n) => n.id === 'export-voucher-industry-2027');
   assert.deepEqual(['2026-12-20', '2026-12-21', '2027-01-08', '2027-01-09'].map((d) => noticeStatus(voucher, d)), ['upcoming', 'open', 'open', 'closed']);
-  assert.equal(findNotices(catalog.notices, {}, '2026-12-25').length, 8);
+  assert.equal(findNotices(catalog.notices, {}, '2026-12-25').length, 9);
   assert.deepEqual(findNotices(catalog.notices, {}, '2027-01-05').map((n) => n.id), ['smart-factory-2027', 'export-voucher-industry-2027', 'export-voucher-urgent-2027-1', 'process-automation-2027', 'robot-manufacturing-2027', 'policy-loan-2027']);
 });
 
@@ -32,7 +32,7 @@ test('the check date is never shown newer than it is', () => {
 test('the notice list page agrees with the catalog and corrects its own labels', () => {
   const items = [...page.matchAll(/<li class="notice" data-start="([\d-]+)" data-end="([\d-]+)">([\s\S]*?)<\/li>/g)];
   assert.equal(items.length, page.match(/<li class="notice"/g).length);
-  assert.equal(items.length, 12);
+  assert.equal(items.length, 14);
   for (const n of catalog.notices.filter((x) => x.checkedOn)) {
     const found = items.find(([, , , body]) => body.includes('>' + n.title + '</h2>'));
     assert.ok(found, n.id); assert.deepEqual([found[1], found[2]], [n.start, n.end]); assert.ok(found[3].replaceAll('&amp;', '&').includes(n.url));

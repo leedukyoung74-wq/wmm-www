@@ -2,6 +2,36 @@
   "checkedOn": "2026-11-23",
   "notices": [
     {
+      "id": "small-business-voucher-2026",
+      "title": "소상공인 경영안정 바우처 지원사업",
+      "region": "전국",
+      "category": "funding",
+      "audience": [
+        "solo"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2026-02-09",
+      "end": "2026-12-31",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073327&parentSeq=1073327",
+      "summary": "소상공인의 경영안정을 돕는 바우처입니다. 수정 공고(제2026-673호)로 접수 마감이 12월 31일 오후 6시까지로 바뀌었습니다."
+    },
+    {
+      "id": "regional-growth-engine-2027",
+      "title": "2027년도 5극3특 성장엔진 사업화 지원사업",
+      "region": "전국",
+      "category": "operations",
+      "audience": [
+        "business"
+      ],
+      "agency": "중소벤처기업부",
+      "start": "2027-01-11",
+      "end": "2027-01-22",
+      "checkedOn": "2026-12-25",
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073477&parentSeq=1073477",
+      "summary": "지역 중소기업의 사업화를 지원합니다. 지역과 분야 조건은 공고 제2026-682호에서 확인하세요."
+    },
+    {
       "id": "export-voucher-industry-2027",
       "title": "2027년 수출지원기반활용사업 참여기업 모집 (산업(패키지)바우처)",
       "region": "전국",
@@ -58,8 +88,8 @@
       "start": "2026-12-07",
       "end": "2027-01-06",
       "checkedOn": "2026-12-25",
-      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1072666&parentSeq=1072666",
-      "summary": "제조 현장의 스마트공장 구축을 지원합니다. 12월 24일에 수정 공고가 나왔으니 최신 공고문을 확인하세요."
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073564&parentSeq=1073564",
+      "summary": "제조 현장의 스마트공장 구축을 지원합니다. 12월 24일에 나온 수정 공고(제2026-695호)로 연결합니다."
     },
     {
       "id": "process-automation-2027",
@@ -73,8 +103,8 @@
       "start": "2026-12-11",
       "end": "2027-01-21",
       "checkedOn": "2026-12-25",
-      "url": "https://www.mss.go.kr/common/board/Download.do?bcIdx=1073237&cbIdx=310&streFileNm=517f485b-b41f-462d-b686-dab3e63c0fa4.pdf",
-      "summary": "제조기반기업의 자동화 공정 구축을 지원합니다. 접수는 1월 21일 오후 5시까지이며 공식 원문은 PDF입니다."
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073326&parentSeq=1073326",
+      "summary": "제조기반기업의 자동화 공정 구축을 지원합니다. 접수는 1월 21일 오후 5시까지이며, 수정 공고(제2026-677호)로 연결합니다."
     },
     {
       "id": "robot-manufacturing-2027",
@@ -88,8 +118,8 @@
       "start": "2026-12-11",
       "end": "2027-01-21",
       "checkedOn": "2026-12-25",
-      "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
-      "summary": "제조 현장의 로봇 도입을 지원합니다. 사업공고 목록에서 공고 제2026-662호를 확인하세요."
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073236&parentSeq=1073236",
+      "summary": "제조 현장의 로봇 도입을 지원합니다. 공고 제2026-662호의 신청 자격과 제출서류를 확인하세요."
     },
     {
       "id": "policy-loan-2027",
@@ -103,8 +133,8 @@
       "start": "2027-01-04",
       "end": "2027-12-31",
       "checkedOn": "2026-12-25",
-      "url": "https://www.mss.go.kr/site/smba/ex/bbs/List.do?cbIdx=310",
-      "summary": "중소기업 정책자금의 한 해 융자계획입니다. 세부 접수 일정은 사업공고 목록의 공고 제2026-686호에서 확인하세요."
+      "url": "https://www.mss.go.kr/site/smba/ex/bbs/View.do?cbIdx=310&bcIdx=1073534&parentSeq=1073534",
+      "summary": "중소기업 정책자금의 한 해 융자계획입니다. 자금별 조건과 접수 일정은 공고 제2026-686호에서 확인하세요."
     },
     {
       "id": "ddm-venture-academy-11",
