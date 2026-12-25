@@ -19,8 +19,12 @@ test('every notice has a unique id, an https source and a readable period', () =
 test('status follows the calendar on both sides of a deadline', () => {
   const voucher = catalog.notices.find((n) => n.id === 'export-voucher-industry-2027');
   assert.deepEqual(['2026-12-20', '2026-12-21', '2027-01-08', '2027-01-09'].map((d) => noticeStatus(voucher, d)), ['upcoming', 'open', 'open', 'closed']);
-  assert.equal(findNotices(catalog.notices, {}, '2026-12-25').length, 9);
-  assert.deepEqual(findNotices(catalog.notices, {}, '2027-01-05').map((n) => n.id), ['smart-factory-2027', 'export-voucher-industry-2027', 'export-voucher-urgent-2027-1', 'process-automation-2027', 'robot-manufacturing-2027', 'policy-loan-2027']);
+  for (const d of ['2026-12-25', '2027-01-01', '2027-01-08', '2027-01-09', '2027-07-01']) {
+    const open = catalog.notices.filter((n) => n.start <= d && d <= n.end).map((n) => n.id).sort();
+    assert.deepEqual(findNotices(catalog.notices, {}, d).map((n) => n.id).sort(), open, d);
+  }
+  const fixed = ['smart-factory-2027', 'export-voucher-industry-2027', 'export-voucher-urgent-2027-1', 'process-automation-2027', 'robot-manufacturing-2027', 'policy-loan-2027', 'regional-growth-engine-2027', 'growth-innovation-2027'];
+  assert.deepEqual(findNotices(catalog.notices.filter((n) => fixed.includes(n.id)), {}, '2027-01-05').map((n) => n.id), ['smart-factory-2027', 'export-voucher-industry-2027', 'export-voucher-urgent-2027-1', 'process-automation-2027', 'robot-manufacturing-2027', 'policy-loan-2027']);
 });
 
 test('the check date is never shown newer than it is', () => {
@@ -32,9 +36,13 @@ test('the check date is never shown newer than it is', () => {
 test('the notice list page agrees with the catalog and corrects its own labels', () => {
   const items = [...page.matchAll(/<li class="notice" data-start="([\d-]+)" data-end="([\d-]+)">([\s\S]*?)<\/li>/g)];
   assert.equal(items.length, page.match(/<li class="notice"/g).length);
-  assert.equal(items.length, 14);
+  const said = page.match(/원문 대조일 <time datetime="([\d-]+)">[\d-]+<\/time> · 새 공고 (\d+)건 \(이전 (\d+)건/);
+  const checked = catalog.notices.filter((n) => n.checkedOn);
+  assert.equal(Number(said[2]), checked.length); assert.equal(items.length, checked.length + Number(said[3]));
+  assert.equal(said[1], checked.map((n) => n.checkedOn).sort().at(-1));
+  assert.equal(new Set(catalog.notices.map((n) => n.id)).size, catalog.notices.length);
   for (const n of catalog.notices.filter((x) => x.checkedOn)) {
-    const found = items.find(([, , , body]) => body.includes('>' + n.title + '</h2>'));
+    const found = items.find(([, , , body]) => body.replaceAll('&amp;', '&').includes('>' + n.title + '</h2>'));
     assert.ok(found, n.id); assert.deepEqual([found[1], found[2]], [n.start, n.end]); assert.ok(found[3].replaceAll('&amp;', '&').includes(n.url));
   }
   assert.ok(!page.includes('원문 기간 내')); assert.ok(page.includes('id="notice-state-js"'));
