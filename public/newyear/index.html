@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2027 새해 인사 카드 | WMM 월드메이킹멤버스</title>
+<meta name="description" content="2027년 새해의 첫 햇살을 담은 인사 카드가 도착했습니다. 눌러서 열어 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WORLD MAKING MEMBERS">
+<meta property="og:title" content="2027년, 새해 복 많이 받으세요">
+<meta property="og:description" content="새해 인사 카드가 도착했습니다. 눌러서 열어 보세요.">
+<meta property="og:url" content="https://www.wmm-hoa.com/newyear/">
+<meta property="og:image" content="https://www.wmm-hoa.com/newyear/share-2027.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.wmm-hoa.com/newyear/">
+<link rel="icon" href="/images/wmm-mark-black.png">
+<meta name="theme-color" content="#0d0c0a">
+<script>
+/* 받은 카드의 이름은 주소의 # 뒤에만 있어 서버로 가지 않는다. 읽자마자 주소에서 지운다. */
+(function(){var h=location.hash.slice(1),k='wmm.ny',d='';try{if(h.indexOf('c=')===0){d=h.slice(2);sessionStorage.setItem(k,d);history.replaceState(null,'',location.pathname+'#card')}else if(h==='card')d=sessionStorage.getItem(k)||''}catch(e){d=h.indexOf('c=')===0?h.slice(2):''}
+window.NY={card:h==='card'||h.indexOf('c=')===0,data:d};document.documentElement.className=window.NY.card?'recv':'send'})();
+</script>
+<link rel="preload" as="font" type="font/woff2" href="/newyear/ny-bold.woff2" crossorigin>
+<link rel="stylesheet" href="/newyear/newyear.css?v=2">
+</head>
+<body>
+<main class="stage">
+  <section class="card" aria-live="polite">
+    <picture class="bg" aria-hidden="true"><source class="only-wide" media="(min-aspect-ratio:3/4)" srcset="/newyear/dawn-l.webp"><img src="/newyear/dawn-p.webp" alt="" fetchpriority="high"></picture>
+    <i class="glow" aria-hidden="true"></i><i class="veil" aria-hidden="true"></i><canvas class="dust" aria-hidden="true"></canvas>
+    <img class="seal" src="/images/wmm-logo-white.png" width="787" height="772" alt="WMM 월드메이킹멤버스">
+    <p class="to" hidden></p>
+    <div class="num" role="img" aria-label="2027"><img src="/newyear/num-900.webp" srcset="/newyear/num-900.webp 900w, /newyear/num-1600.webp 1600w" sizes="(min-aspect-ratio:3/4) 42vw, 80vw" width="900" height="307" alt=""><i></i></div>
+    <div class="words"><h1></h1><p class="msg"></p><p class="from" hidden></p>
+      <div class="go"><a class="btn home" href="/">WMM 홈페이지 들어가기</a><a class="again" href="/newyear/">나도 새해 인사 보내기</a></div></div>
+  </section>
+  <form class="panel" autocomplete="off">
+    <a class="top" href="/"><img src="/images/wmm-logo-white.png" width="787" height="772" alt=""><span>WORLD MAKING MEMBERS</span></a>
+    <h2>2027 새해 인사 카드</h2>
+    <p class="lead">이름만 적으면 새해 첫 햇살을 담은 카드가 됩니다.</p>
+    <label for="f-to">받는 분</label><input id="f-to" maxlength="20" placeholder="예: 김하늘 대표님" enterkeyhint="next">
+    <label for="f-from">보내는 분</label><input id="f-from" maxlength="24" placeholder="예: 월드메이킹멤버스 홍길동" enterkeyhint="done">
+    <fieldset><legend>인사말</legend><div class="kinds"></div></fieldset>
+    <button class="btn send" type="submit">카카오톡으로 보내기</button>
+    <button class="line copy" type="button">카드 주소만 복사</button>
+    <p class="say" role="status"></p>
+    <p class="note">이름은 카드 주소에만 담기고 따로 저장하지 않습니다.</p>
+  </form>
+</main>
+<script src="/newyear/newyear.js?v=3"></script>
+</body>
+</html>
