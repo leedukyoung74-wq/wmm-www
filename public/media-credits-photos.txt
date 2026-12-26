@@ -1,3 +1,8 @@
 Photos replaced 2026-11-22 (real photographs, free licences):
 Pexels (Pexels License): 1181406, 3184339, 2079296, 7433869, 590016, 6476589, 3184465, 3760067, 1181244, 1267338, 8062306, 1181396, 4483610, 3194519, 268362, 1595391, 3184292 — https://www.pexels.com/photo/<id>/
 Unsplash (Unsplash License): photo-1706456873949-f7651c55a562 by Andrey K — https://unsplash.com/photos/rccbptXljzw
+
+First page redesigned 2026-12-26:
+NASA (credit required, no endorsement implied): iss038e038300, iss066e158841 — https://images.nasa.gov/
+Rotating Earth: rendered by WMM from NASA Black Marble / Blue Marble maps
+Pexels (Pexels License): 5918391, 3848789, 7845344, 8355406, 18495179 (signs removed), 11825324, 41378614 — https://www.pexels.com/photo/<id>/
