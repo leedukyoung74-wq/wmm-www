@@ -25,12 +25,12 @@ a{color:inherit}[hidden]{display:none!important}img{display:block}
 .go{margin-top:calc(var(--u)*4.6);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*1);animation:up 1.5s 2.5s backwards}
 .btn{display:flex;align-items:center;justify-content:center;border:0;border-radius:99px;background:linear-gradient(#F3DDA9,#D9B878);color:#17130b;font-weight:700;font-size:18px;line-height:1.2;font-family:inherit;min-height:58px;padding:0 34px;text-decoration:none;cursor:pointer}
 .go .btn{width:100%;max-width:360px;font-size:max(12px,calc(var(--u)*4.6));min-height:calc(var(--u)*14.4)}
+.go .open{font-size:15px;color:#CFC6B4;padding:10px;text-underline-offset:.35em;text-decoration-color:#E7CC9466}
 .btn:hover{filter:brightness(1.06)}:is(a,button,input):focus-visible,.kinds input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
 .recv .panel{display:none}.recv .card{min-height:100svh;padding-bottom:env(safe-area-inset-bottom,0px)}
 /* 보내는 화면 */
 .panel{border:0;margin:0;padding:34px max(22px,env(safe-area-inset-left,0px)) 56px}
 .send .stage{max-width:1240px;margin:0 auto}.send .card{--u:min(.72vw,3px);width:calc(var(--u)*100);margin:26px auto 0;height:calc(var(--u)*212);border-radius:calc(var(--u)*7);box-shadow:0 0 0 1px #E7CC9438,0 40px 90px #000}
-.send .card .go{pointer-events:none}
 .top{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:15px;margin-bottom:34px;min-height:44px}.top img{width:44px;height:auto}
 .panel h2{margin:0;font-size:clamp(34px,8.6vw,60px);line-height:1.14;letter-spacing:-.055em;color:#fff}.lead{margin:14px 0 30px;font-size:18px;color:#E3DED4}
 label,legend{display:block;font-weight:700;color:#E7CC94;font-size:16px;margin:22px 0 8px;padding:0}
@@ -40,6 +40,8 @@ fieldset{border:0;margin:24px 0 0;padding:0}legend{margin-top:0}.kinds{display:g
 .send .btn.send{width:100%;margin-top:30px;min-height:64px;font-size:20px}.line{display:block;margin:14px auto 0;background:none;border:0;color:#F1E3C2;font-size:16px;font-family:inherit;min-height:44px;text-decoration:underline;text-underline-offset:.4em;text-decoration-color:#E7CC9480;cursor:pointer}
 .say{min-height:1.7em;margin:10px 0 0;text-align:center;color:#fff;font-weight:700}.note{margin:8px 0 0;text-align:center;font-size:15px;color:#B9B2A4}
 @media(min-width:900px){.send .stage{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(40px,8vw,130px);align-items:center;min-height:100vh;padding:30px 48px}.send .card{order:2;margin:0;--u:min(4px,.44vh)}.panel{padding:0;max-width:560px}.panel h2{font-size:clamp(44px,4.6vw,66px)}}
+/* 카카오톡 안처럼 화면이 짧을 때: 홈페이지 단추를 아래에 늘 보이게 */
+@media(min-aspect-ratio:100/212) and (max-aspect-ratio:3/4){.recv .go{position:fixed;z-index:5;left:0;right:0;bottom:0;margin:0;gap:0;padding:26px max(20px,env(safe-area-inset-right,0px)) calc(14px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));background:linear-gradient(transparent,#0d0c0a 26px)}.recv .go .btn{min-height:54px;font-size:17px}.recv .words{padding-bottom:112px}.recv .go .open{padding:9px 10px 0}}
 /* 받은 화면이 넓을 때: 왼쪽 글, 오른쪽 해 */
 @media(min-aspect-ratio:3/4){
 .recv .bg img{height:100%;object-fit:cover;object-position:67% 50%}.recv .card{display:flex;align-items:center}

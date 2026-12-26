@@ -11,8 +11,8 @@
 <meta property="og:title" content="HAPPY NEW YEAR 2027">
 <meta property="og:description" content="새로운 시작, 더 큰 가능성. 이덕영 대표이사의 새해 인사입니다. 눌러서 열어 보세요.">
 <meta property="og:url" content="https://www.wmm-hoa.com/newyear/">
-<meta property="og:image" content="https://claude-release-1226.wmm-www.pages.dev/newyear/share-2027b.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://claude-release-1226.wmm-www.pages.dev/newyear/wmm-newyear-2027.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://www.wmm-hoa.com/newyear/">
 <link rel="icon" href="/images/wmm-mark-black.png">
@@ -20,10 +20,12 @@
 <script>
 /* 받은 카드의 이름은 주소의 # 뒤에만 있어 서버로 가지 않는다. 읽자마자 주소에서 지운다. */
 (function(){var h=location.hash.slice(1),k='wmm.ny',d='';try{if(h.indexOf('c=')===0){d=h.slice(2);sessionStorage.setItem(k,d);history.replaceState(null,'',location.pathname+'#card')}else if(h==='card')d=sessionStorage.getItem(k)||''}catch(e){d=h.indexOf('c=')===0?h.slice(2):''}
-window.NY={card:h!=='send',data:d};document.documentElement.className=window.NY.card?'recv':'send'})();
+/* 보내는 화면 주소(#send)가 그대로 전달돼도 받은 분에게는 카드가 보인다. 보내는 분은 기기마다 한 번만 연다. */
+var me=h==='sender';try{if(me){localStorage.setItem('wmm.ny.me','1');history.replaceState(null,'',location.pathname+'#send')}else if(h==='send')me=localStorage.getItem('wmm.ny.me')==='1'}catch(e){}
+window.NY={card:!me,ask:h==='send'&&!me,data:d};document.documentElement.className=me?'send':'recv'})();
 </script>
 <link rel="preload" as="font" type="font/woff2" href="/newyear/ny-bold.woff2" crossorigin>
-<link rel="stylesheet" href="/newyear/newyear.css?v=5">
+<link rel="stylesheet" href="/newyear/newyear.css?v=6">
 </head>
 <body>
 <main class="stage">
@@ -34,7 +36,7 @@ window.NY={card:h!=='send',data:d};document.documentElement.className=window.NY.
     <p class="to" hidden></p>
     <div class="num" role="img" aria-label="2027"><img src="/newyear/num-900.webp" srcset="/newyear/num-900.webp 900w, /newyear/num-1600.webp 1600w" sizes="(min-aspect-ratio:3/4) 42vw, 80vw" width="900" height="307" alt=""><i></i></div>
     <div class="words"><p class="hny">HAPPY NEW YEAR 2027</p><h1></h1><p class="msg m1"></p><p class="msg m2"></p><p class="wish"></p><div class="from"><p class="who"></p><p class="co">WORLD MAKING MEMBERS Co., Ltd.</p><p class="tag">Connecting the World, Creating the Future Together.</p></div>
-      <div class="go"><a class="btn home" href="/">WMM 홈페이지 들어가기</a></div></div>
+      <div class="go"><a class="btn home" href="https://www.wmm-hoa.com/">WMM 홈페이지 들어가기</a><a class="open" href="#sender" hidden>보내는 화면 열기</a></div></div>
   </section>
   <form class="panel" autocomplete="off">
     <a class="top" href="/"><img src="/newyear/seal.webp" width="300" height="294" alt=""><span>WORLD MAKING MEMBERS</span></a>
@@ -48,6 +50,6 @@ window.NY={card:h!=='send',data:d};document.documentElement.className=window.NY.
     <p class="note">이름은 카드 주소에만 담기고 따로 저장하지 않습니다.</p>
   </form>
 </main>
-<script src="/newyear/newyear.js?v=5"></script>
+<script src="/newyear/newyear.js?v=7"></script>
 </body>
 </html>
