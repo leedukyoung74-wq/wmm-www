@@ -84,3 +84,8 @@ html .pg>section#home.cover.p-hero{--r:20.5vw;--cx:86.6vw;--cy:calc((100svh - va
   .pg .kit-in>.m3{min-height:60svh}.pg .kit-txt{padding-top:0}.pg .hqp-flow{display:block}.pg .hqp-flow li+li{margin-top:8px}.pg .hqp-flow li+li::before{margin:0 10px 0 0;content:"↓"}.pg .artism figure img{aspect-ratio:4/3}
 }
 @media(max-width:560px){.pg .tiers,.pg :is(.fields,.hqp-fields,.hqp-stages,.flow,.mv){grid-template-columns:minmax(0,1fr)}.pg .ov-t div{grid-template-columns:104px minmax(0,1fr)}.pg .hqp-cons ul.two{columns:1}.pg .artism dl div,.pg .kit-list div{grid-template-columns:minmax(0,1fr);gap:2px}.p-hero .hero-act .btn{flex:none}}
+
+/* 칸 안의 공식 로고 */
+.pg .duo .card{justify-content:flex-start}.pg .duo .card h3{margin-top:0}.pg .duo .card .btn{margin-top:auto}.pg .duo .card p{margin-bottom:28px}
+.pg .card .c-logo{display:block;width:auto;height:clamp(170px,17vw,270px);margin:0 0 calc(clamp(24px,2.6vw,44px) + clamp(28px,3.4vw,60px))}
+.pg .duo .card.light{padding-top:0}.pg .card .c-top{align-self:stretch;display:block;background:var(--w-black);margin:0 calc(clamp(30px,4vw,76px)*-1) clamp(28px,3.4vw,60px);padding:clamp(30px,4vw,76px) clamp(30px,4vw,76px) clamp(24px,2.6vw,44px)}.pg .card .c-top .c-logo{margin:0;max-width:100%;object-fit:contain;object-position:left}
