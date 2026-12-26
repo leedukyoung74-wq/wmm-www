@@ -44,6 +44,8 @@ html .wr-auth-content h1{font-size:clamp(34px,4.4vw,68px)!important;line-height:
 @media(min-width:801px) and (max-width:1500px){.re .p-copy p{max-width:36vw;text-wrap:pretty}}
 .re .p-copy h1{max-width:none!important;line-height:0!important}.re .p-copy h1 img{display:block;width:auto;height:clamp(230px,43svh,470px);max-width:34vw;object-fit:contain;object-position:left}@media(max-width:800px){.re .p-copy h1 img{height:clamp(160px,25svh,240px);max-width:78vw}.re>.p-hero>.m3{height:33svh!important}.re .p-hero .p-in{padding-block:33svh 56px!important}}
 .bs .services article>*{grid-column:auto!important;min-width:0}@media(max-width:800px){.bs .services article>*{grid-column:1!important}}
+.re .radar-more{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;color:#fff;font-size:16px;border-bottom:1px solid var(--w-gold);text-decoration:none}.re .radar-more:hover{color:var(--w-gold)}
+@media(max-width:800px){.st .panel *{min-width:0}.st .panel :is(button,a){white-space:normal;max-width:100%}.st .panel>div:not(.heading){grid-template-columns:minmax(0,1fr)}.st .panel :is(input,select,textarea):not([type=checkbox]){max-width:100%}}
 /* 국내 지도 */
 html .wr-auth-top,html .wr-preview-top,html .wr-preview-bottom,html .wr-preview-grid,html .wr-auth-gate:before,html .wr-auth-preview:after{display:none!important}
 html .wr-auth-gate{padding-top:0!important;padding-bottom:20px!important}
