@@ -1,0 +1,58 @@
+/* 2027 새해 인사 카드. --u 는 카드 너비의 1%: 받은 화면과 보내는 화면의 미리보기가 같은 비율로 보인다 */
+@font-face{font-family:"NY";src:url(ny-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"NY";src:url(ny-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"NYN";src:url(ny-names.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"WMM Nexon Lv1";src:url(/fonts/NEXONLv1GothicRegular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:"WMM Nexon Lv1";src:url(/fonts/NEXONLv1GothicBold.ttf);font-weight:700;font-display:swap}
+*{box-sizing:border-box}html{background:#0d0c0a;-webkit-text-size-adjust:100%}
+body{margin:0;background:#0d0c0a;color:#fff;font:400 17px/1.7 "NY","NYN","WMM Nexon Lv1","NEXON Lv1 Gothic","Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}[hidden]{display:none!important}img{display:block}
+.card{--u:1vw;position:relative;overflow:hidden;isolation:isolate;background:#0d0c0a}
+.bg img{position:absolute;inset:0;width:100%;height:auto;z-index:-3;animation:dawn 3.2s cubic-bezier(.3,0,.2,1) backwards}
+.glow{position:absolute;z-index:-2;left:50%;top:calc(var(--u)*65);width:calc(var(--u)*150);aspect-ratio:1;transform:translate(-50%,-50%);background:radial-gradient(circle,#ffe9b84d 0,#f0c36a24 18%,transparent 52%);mix-blend-mode:screen;animation:breathe 7s ease-in-out 3s infinite,fade 3.4s backwards}
+.veil{position:absolute;z-index:-1;inset:0;background:linear-gradient(transparent calc(var(--u)*76),#0d0c0ad9 calc(var(--u)*101),#0d0c0a calc(var(--u)*128))}
+.dust{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.seal{position:absolute;left:50%;top:calc(var(--u)*7);width:calc(var(--u)*13);height:auto;transform:translateX(-50%);animation:fade 1.6s .5s backwards}
+.to{position:absolute;left:0;right:0;top:calc(var(--u)*23.5);margin:0;padding:0 calc(var(--u)*6);text-align:center;font-size:calc(var(--u)*4.7);line-height:1.4;color:#F1E3C2;animation:fade 1.6s .9s backwards}
+.num{position:absolute;left:50%;top:calc(var(--u)*35.5);width:calc(var(--u)*79);transform:translateX(-50%);animation:rise 2.6s .5s cubic-bezier(.16,.8,.24,1) backwards}
+.num img{width:100%;height:auto}.num i{position:absolute;inset:0;background:linear-gradient(105deg,transparent 42%,#fffdf0cc 50%,transparent 58%) 130% 0/300% 100% no-repeat;-webkit-mask:url(num-900.webp) center/100% 100%;mask:url(num-900.webp) center/100% 100%;animation:shine 6.5s 3s ease-in-out infinite}
+.words{position:relative;padding:calc(var(--u)*96) calc(var(--u)*6) calc(var(--u)*6);text-align:center}.words p{margin:0}
+.words .hny{font-size:calc(var(--u)*4);line-height:1.3;color:#E7CC94;letter-spacing:.06em;font-weight:700;animation:up 1.5s 1.5s backwards}
+.words h1{margin:calc(var(--u)*1.6) 0 0;text-wrap:balance;font-size:calc(var(--u)*7.3);line-height:1.22;letter-spacing:-.05em;font-weight:700;animation:up 1.5s 1.7s backwards}
+.words .msg{margin:calc(var(--u)*3) auto 0;font-size:calc(var(--u)*4.1);line-height:1.58;color:#ECE7DC;text-wrap:balance;animation:up 1.5s 2s backwards}.words .m2{margin-top:calc(var(--u)*1.8)}
+.words .wish{margin-top:calc(var(--u)*3);font-size:calc(var(--u)*5.2);line-height:1.35;font-weight:700;letter-spacing:-.03em;animation:up 1.5s 2.2s backwards}
+.words .from{margin:calc(var(--u)*4) 0 0;line-height:1.45;animation:up 1.5s 2.4s backwards}.who{font-size:calc(var(--u)*4.8);font-weight:700;color:#E7CC94}.co{font-size:calc(var(--u)*3.7);color:#fff}.tag{font-size:calc(var(--u)*3.4);color:#D9D2C4;text-wrap:balance}
+.go{margin-top:calc(var(--u)*4.6);display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*1);animation:up 1.5s 2.5s backwards}
+.btn{display:flex;align-items:center;justify-content:center;border:0;border-radius:99px;background:linear-gradient(#F3DDA9,#D9B878);color:#17130b;font-weight:700;font-size:18px;line-height:1.2;font-family:inherit;min-height:58px;padding:0 34px;text-decoration:none;cursor:pointer}
+.go .btn{width:100%;max-width:360px;font-size:max(12px,calc(var(--u)*4.6));min-height:calc(var(--u)*14.4)}
+.btn:hover{filter:brightness(1.06)}:is(a,button,input):focus-visible,.kinds input:focus-visible+span{outline:2px solid #fff;outline-offset:3px}
+.recv .panel{display:none}.recv .card{min-height:100svh;padding-bottom:env(safe-area-inset-bottom,0px)}
+/* 보내는 화면 */
+.panel{border:0;margin:0;padding:34px max(22px,env(safe-area-inset-left,0px)) 56px}
+.send .stage{max-width:1240px;margin:0 auto}.send .card{--u:min(.72vw,3px);width:calc(var(--u)*100);margin:26px auto 0;height:calc(var(--u)*212);border-radius:calc(var(--u)*7);box-shadow:0 0 0 1px #E7CC9438,0 40px 90px #000}
+.send .card .go{pointer-events:none}
+.top{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;font-size:15px;margin-bottom:34px;min-height:44px}.top img{width:44px;height:auto}
+.panel h2{margin:0;font-size:clamp(34px,8.6vw,60px);line-height:1.14;letter-spacing:-.055em;color:#fff}.lead{margin:14px 0 30px;font-size:18px;color:#E3DED4}
+label,legend{display:block;font-weight:700;color:#E7CC94;font-size:16px;margin:22px 0 8px;padding:0}
+.panel>input{width:100%;height:58px;border:0;border-radius:4px;background:#221f1a;color:#fff;font-size:18px;font-family:inherit;padding:0 18px}.panel>input::placeholder{color:#A9A294}
+fieldset{border:0;margin:24px 0 0;padding:0}legend{margin-top:0}.kinds{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kinds label{margin:0;cursor:pointer}.kinds input{position:absolute;opacity:0}
+.kinds span{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:4px;background:#221f1a;color:#fff;font-weight:400;font-size:17px}.kinds input:checked+span{background:#E7CC94;color:#17130b;font-weight:700}
+.send .btn.send{width:100%;margin-top:30px;min-height:64px;font-size:20px}.line{display:block;margin:14px auto 0;background:none;border:0;color:#F1E3C2;font-size:16px;font-family:inherit;min-height:44px;text-decoration:underline;text-underline-offset:.4em;text-decoration-color:#E7CC9480;cursor:pointer}
+.say{min-height:1.7em;margin:10px 0 0;text-align:center;color:#fff;font-weight:700}.note{margin:8px 0 0;text-align:center;font-size:15px;color:#B9B2A4}
+@media(min-width:900px){.send .stage{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(40px,8vw,130px);align-items:center;min-height:100vh;padding:30px 48px}.send .card{order:2;margin:0;--u:min(4px,.44vh)}.panel{padding:0;max-width:560px}.panel h2{font-size:clamp(44px,4.6vw,66px)}}
+/* 받은 화면이 넓을 때: 왼쪽 글, 오른쪽 해 */
+@media(min-aspect-ratio:3/4){
+.recv .bg img{height:100%;object-fit:cover;object-position:67% 50%}.recv .card{display:flex;align-items:center}
+.recv .glow{left:67%;top:50%;width:90vh}.recv .veil{background:linear-gradient(90deg,#0d0c0af2 0,#0d0c0abf 34%,transparent 62%)}
+.recv .num{left:67%;top:auto;bottom:calc(50% + 4.5vh);width:min(44vw,82vh)}
+.recv .seal{left:5vw;top:4.5vh;transform:none;width:clamp(56px,5vw,84px)}
+.recv .words{padding:19vh 0 7vh 5vw;width:min(45vw,700px);text-align:left}.recv .to{position:absolute;left:5vw;right:auto;top:calc(4.5vh + clamp(56px,5vw,84px) + 3.4vh);padding:0;font-size:clamp(20px,1.8vw,30px);max-width:40vw;text-align:left}
+.recv .words .hny{font-size:clamp(15px,1.15vw,20px)}.recv .words h1{font-size:clamp(34px,3.7vw,64px);margin-top:8px}.recv .words .msg{font-size:clamp(17px,1.3vw,22px);margin:20px 0 0;text-wrap:pretty}.recv .words .m2{margin-top:10px}
+.recv .words .wish{font-size:clamp(20px,1.7vw,29px);margin-top:20px}.recv .words .from{margin-top:22px}.recv .who{font-size:clamp(18px,1.4vw,24px)}.recv .co{font-size:clamp(15px,1.05vw,18px)}.recv .tag{font-size:clamp(15px,1vw,17px)}
+.recv .go{align-items:flex-start;margin-top:28px;gap:12px}.recv .go .btn{width:auto;font-size:18px;min-height:60px}.recv }
+@media(min-aspect-ratio:3/4) and (max-height:560px){.recv .seal{display:none}.recv .card{display:block}.recv .to{position:static;margin:0;padding:7vh 5vw 0;font-size:16px}.recv .words{padding:5vh 0 6vh 5vw}.recv .words .msg,.recv .co,.recv .tag{font-size:15px;line-height:1.55}.recv .words .msg{margin-top:8px}.recv .words .wish{font-size:18px;margin-top:10px}.recv .words .from{margin-top:8px}.recv .who{font-size:16px}.recv .go{margin-top:14px}.recv .go .btn{min-height:46px;font-size:15px}}
+@media(min-aspect-ratio:3/4) and (max-width:899px){.recv .words{width:44vw}.recv .words h1{font-size:4.6vw}}
+.send .only-wide{display:none}
+@keyframes dawn{from{filter:brightness(.12)}to{filter:none}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes breathe{50%{opacity:.62}}
+@keyframes rise{from{opacity:0;transform:translate(-50%,16%)}to{opacity:1;transform:translate(-50%,0)}}@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}@keyframes shine{0%{background-position:130% 0}45%,100%{background-position:-60% 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.num i{display:none}}
