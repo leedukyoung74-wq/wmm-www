@@ -13,6 +13,7 @@ html .gh {background:#181716;box-shadow:0 1px 0 rgba(230,202,142,.24)}
 html .gh-in {max-width:1320px}
 html .gh-cta {background:#E6CA8E;color:#191610;border:1px solid #F5E4BA;box-shadow:0 4px 18px rgba(0,0,0,.15)}
 html .gh-cta:is(:hover,:focus-visible) {background:#F4DFAC;color:#171411}
+html .gh .gh-cta,html .gh .gh-cta span {color:#191610!important}
 html .gh-lang {border-color:rgba(230,202,142,.48)}
 html .gh a:focus-visible,html .hub a:focus-visible,html .hero a:focus-visible,html .rule a:focus-visible,html .net a:focus-visible {outline:3px solid #F5DFA8;outline-offset:4px}
 html .gf {background:#181716;border-top:1px solid rgba(230,202,142,.34)}
@@ -67,7 +68,7 @@ main .who-grid span {color:#76501d}
 main .who-grid small {color:#76501d}
 main>.net {
   position:relative;isolation:isolate;
-  background:linear-gradient(100deg,rgba(18,20,22,.94),rgba(18,20,22,.84)),url(/media/port-poster.jpg) center 47%/cover no-repeat;
+  background:linear-gradient(100deg,rgba(18,20,22,.94),rgba(18,20,22,.84)),url(/media/port-poster-1600.webp) center 47%/cover no-repeat;
 }
 main>.net .net-grid {border-top:1px solid rgba(230,202,142,.58)}
 main>.net .net-grid h3 {color:#F1DBAB}
@@ -81,7 +82,8 @@ main .ceo img {border-radius:8px 8px 0 0;border-color:#A47B36}
 main>.rule {background:linear-gradient(115deg,#24211c,#171615)}
 main>.rule .rules {border-top-color:rgba(230,202,142,.4)}
 main .gc-pics img,main .gc-pics .doc img {border-radius:8px}
-main>.hist {background:#F0EDE7}
+/* The history section carries light text, so its ground stays dark. */
+main>.hist {background:linear-gradient(180deg,#1D1B18,#141312)}
 /* Support centre: same visual vocabulary, without touching search or forms. */
 html main>section#home.hero {
   background-color:#24211d!important;
@@ -99,7 +101,7 @@ main>.find {background:#F2EFE9}
 main .search,main .notice-card,main .ask-form,main .gl-col,main .spend>div {border:1px solid #e4ded2;border-radius:15px;box-shadow:var(--wmm-shadow)}
 main .notice-card {border-top:2px solid #C2A368}
 main .notice-card h3 {letter-spacing:-.02em}
-main .deliver-pic,main .pitch-pic {border-radius:12px;overflow:hidden}
+main .deliver-pic {border-radius:12px;overflow:hidden}
 main .rw,main .gl-prep {border-radius:15px}
 @media (min-width:1061px) {
   main>.hub .compass {grid-template-columns:minmax(0,1fr) clamp(240px,22vw,315px) minmax(0,1fr)}
@@ -111,7 +113,7 @@ main .rw,main .gl-prep {border-radius:15px}
 @media (max-width:860px) {
   main>.hub .quad {padding:20px}
   main>#home.hero .hero-in {padding-block:42px 40px;gap:32px}
-  main>.net {background-position:60% center}
+  main>.net {background:linear-gradient(100deg,rgba(18,20,22,.94),rgba(18,20,22,.84)),url(/media/port-poster-900.webp) 60% center/cover no-repeat}
 }
 @media (max-width:640px) {
   main>.hub .hub-head {padding-top:40px}
