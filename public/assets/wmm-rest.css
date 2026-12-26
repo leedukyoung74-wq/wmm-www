@@ -42,12 +42,16 @@ html .wr-auth-content h1{font-size:clamp(34px,4.4vw,68px)!important;line-height:
 @media(max-width:680px){.nt .board ul{grid-template-columns:minmax(0,1fr)}.nt .intro h1,.st .intro h1{font-size:13vw}.gn-body>.hero h1{font-size:10.4vw}.st .panel{padding:24px 18px}.gn-body .date small{display:block;margin:6px 0 0}.bs .formrow{display:block}}
 .bs{color:var(--w-ink)}.bs :is(h2,h3){color:inherit!important}.bs #services{color:#fff}.bs #services .services p{color:#E3DED4}.bs #services .services small,.bs #services .eyebrow{color:var(--w-gold)}
 /* 국내 지도 */
-html .wr-auth-preview{background:radial-gradient(ellipse at 52% 46%,#2a2621 0%,#191714 52%,#12110f 84%)!important}
-html .wr-preview-label{background:#171410e6!important}
+html .wr-auth-top,html .wr-preview-top,html .wr-preview-bottom,html .wr-preview-grid,html .wr-auth-gate:before,html .wr-auth-preview:after{display:none!important}
+html .wr-auth-gate{padding-top:0!important;padding-bottom:20px!important}
+html .wr-auth-preview{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;height:clamp(560px,calc(100svh - 78px),900px)!important;min-height:0!important;margin:0!important}
+html .wr-preview-stage{inset:0!important}
+html .wr-preview-rings{width:auto!important;height:88%}
+html .wr-preview-label{background:none!important;border:0!important;padding:0!important;right:0!important;bottom:7%!important;font-size:14px!important;color:#E3DED4!important}
+@media(min-width:1001px){html .wr-auth-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(16px,2vw,36px);min-height:0}html .wr-auth-content h1{font-size:clamp(34px,4vw,62px)!important}}
 html #wmm-business-radar .wr-region-dot .wr-hit,html #wmm-business-radar .wr-region-dot:hover .wr-hit,html #wmm-business-radar .wr-region-dot.wr-active .wr-hit{fill:transparent!important;stroke:none!important}
 html #wmm-business-radar .wr-map-tooltip{background:#171410e6!important}
 html #wmm-business-radar .wr-map-tooltip:empty{display:none}
-html .wr-preview-grid{opacity:.25!important}
 html .wr-preview-rings{border-color:#E7CC9426!important;box-shadow:0 0 0 62px #E7CC9406,0 0 0 120px #E7CC9404!important}
 html .wr-teaser-map image{opacity:1}
 html .wr-teaser-map path{fill:#E7CC94;fill-opacity:0;stroke:#FFF1CF;stroke-opacity:0;stroke-width:1.4;stroke-linejoin:round;transition:fill-opacity .25s,stroke-opacity .25s}
@@ -57,6 +61,6 @@ html .wr-teaser-map circle{fill:#12110f;stroke:#FFF1CF;stroke-width:1.6}
 html .wr-teaser-map a:hover circle,html .wr-teaser-map a:focus-visible circle{fill:#E7CC94}
 html .wr-teaser-map text{fill:#fff;font-size:15px;font-weight:700;paint-order:stroke;stroke:#12110f;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
 html .wr-teaser-map .wr-isl text{font-size:12px;fill:#E3DED4}
-@media(max-width:700px){html .wr-teaser-map text{font-size:20px}html .wr-teaser-map .wr-isl text{font-size:17px}html .wr-teaser-map circle{r:5.5px}html .wr-auth-preview{height:600px!important;min-height:0!important}html .wr-preview-stage{inset:40px 0 104px!important}html .wr-preview-label{bottom:-44px!important;font-size:13px!important}html .wr-teaser-map text{font-size:19px}}
+@media(max-width:700px){html .wr-teaser-map text{font-size:20px}html .wr-teaser-map .wr-isl text{font-size:17px}html .wr-teaser-map circle{r:5.5px}html .wr-auth-preview{height:auto!important;aspect-ratio:470/600;margin:0 -10px 8px!important}html .wr-preview-label{right:10px!important;bottom:3%!important}html .wr-teaser-map text{font-size:19px}}
 html #wmm-business-radar .wr-map-stage{background:radial-gradient(ellipse at 48% 46%,#2a2621 0%,#191714 52%,#12110f 84%)!important}
 html #wmm-business-radar #wr-svg image{filter:none}
