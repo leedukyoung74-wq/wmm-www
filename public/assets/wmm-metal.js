@@ -57,10 +57,9 @@
         var go = s.go, M = mul(rz(-9), mul(rx(17 + s.my * 5 - go * 9), ry((-s.t * .16 - go * 2.2 + s.mx * .25 + 2.5) / D))); return [{ g: 0, M: M, at: [0, go * .55, -4.4], tex: 0, f0: GOLD, ink: INK, rep: 1.2, band: 1, deep: 1.1, grow: [T, T * ease(s.in * .9 + .1)], fog: [3.2, 5.6, .62] }];
       } };
     },
-    mono: function () {
-      return { size: 4.25, geo: [plate(.26, .022), ribbon(1, 0, .010, .006)], tex: [], draw: function (s) {
-        var a = Math.sin(s.t * .32) * 9 - 15 + s.mx * 7 - (1 - ease(s.in)) * 55 + s.go * 26, G = mul(rx(3 + s.my * 5), ry(a)), x = innerWidth > 960 ? Math.max(.26, 1 - (innerWidth < 1200 ? .30 : .45) * 4.4 * s.ar / (4.25 * Math.min(1, s.ar / .98))) : .26, c = [x, .02 + s.go * .3, -4.4], F = [5, 9, .5], L = [{ g: 0, M: G, at: c, f0: GOLD, dome: 1, fog: F }];
-        [1.13, 1.42, 1.78].forEach(function (k, i) { var q = ease(s.in * 1.5 - i * .2), T = mul(ry(a * (.55 - i * .22)), mul(rx(90 + Math.sin(s.t * .25 + i) * 2.5 + s.my * 3), ry(s.t * 3))); L.push({ g: 1, M: T.map(function (x) { return x * k * (.8 + .2 * q); }), at: [c[0], c[1], c[2] - .1 - i * .14], f0: mix([0, 0, 0], GOLD, q * (.62 - i * .17)), fog: F }); }); return L;
+    mono: function () { // 크기와 자리는 wmm-pages.css 의 .cover 가 정한다. 뒤로 번져 나가는 원(.wave)도 거기 있다
+      return { size: 2.96, wait: 1.1, geo: [plate(.13, .018)], tex: [], draw: function (s) {
+        return [{ g: 0, M: mul(rx(1.5 + s.my * 4), ry(Math.sin(s.t * .35) * 6 - 5 + s.mx * 6 - (1 - ease(s.in)) * 24)), at: [0, 0, -4.4], f0: [.70, .605, .43], dome: .42, fog: [5, 9, .3] }];
       } };
     },
     cards: function (words, logo) {
