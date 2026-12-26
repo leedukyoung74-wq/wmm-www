@@ -1,7 +1,7 @@
 /* WMM 실시간 3D 장면 (2026-12-26). 쪽마다 주제에서 나온 물건 하나를 같은 금속과 같은 빛으로 그린다. 외부 도구 없음.
-   쓰는 법: <div class="m3" data-scene="spiral|mono|cards|links|keys|tag" data-words="가|나" data-words-en="a|b"><img ...></div>
+   쓰는 법: <div class="m3" data-scene="spiral|mono|cards|links|keys|tag|plates|radar" data-words="가|나" data-words-en="a|b"><img ...></div>
    spiral 지원사업: 고리가 위로 풀린 나선. 한 바퀴가 한 해이고, 같은 자리에서 위층은 다음 단계의 이름이 온다.
-   mono 회사소개서: 화면 밖까지 나가는 WMM 글자(원본 로고의 외곽선 그대로) / cards 멤버십: 여섯 등급 카드 / links 프로젝트: 맞물린 두 고리 / keys 재단: 피아노 건반 / tag 멤버십: 멤버 태그
+   mono 회사소개서: 화면 밖까지 나가는 WMM 글자(원본 로고의 외곽선 그대로) / cards 멤버십: 여섯 등급 카드 / links 프로젝트: 맞물린 두 고리 / keys 재단: 피아노 건반 / tag 멤버십: 멤버 태그 / plates 비즈니스 스튜디오: 네 가지 결과물이 도는 판 / radar GOV RADAR: 훑고 지나가는 레이더
    WebGL2 가 없거나 데이터 절약이면 안의 그림을 그대로 둔다. */
 (function () {
   'use strict';
@@ -80,6 +80,19 @@
         if (s.quiet) hit = { 9: .8, 13: 1, 16: .6 }; var S = function (M) { return M.map(function (x) { return x * U; }); };
         for (i = 0; i < N; i++) { var x = i - 12, h = hit[i] || 0, wave = (1 - ease(s.in * 2.2 - i / N * 1.1)) * -2.2, a = mul(G, rx(h * 2.6)); L.push({ g: 0, M: S(a), at: to(G, [x * U, (wave - h * .11) * U, 0], o), body: mix([1.75, 1.66, 1.50], [1.9, 1.16, .42], h * .8), gloss: 1, near: [black[(i + 6) % 7] ? 1 : .001, black[i % 7] ? 1 : .001], fog: [4.0, 6.5, 1] });
           if (black[i % 7]) L.push({ g: 1, M: S(G), at: to(G, [(x + .5) * U, (wave + .42) * U, -.99 * U], o), body: [.018, .017, .016], gloss: 1, fog: [4.0, 6.5, 1] }); } return L;
+      } };
+    },
+    plates: function (words) {
+      var n = words().length; return { size: 3.05, geo: [slab(1.22, 1.78, .05, .07, .014, 0, 8)], tex: words().map(function (x, i) { return [1097, 1600, function (g, w, h) { var p = words()[i].split('·'); g.textBaseline = 'alphabetic'; g.font = '700 178px "WMM Nexon Lv1",sans-serif'; p.forEach(function (t, k) { var m = Math.min(1, (w - 180) / g.measureText(t).width); g.save(); g.translate(86, h - 110 - (p.length - 1 - k) * 206); g.scale(m, m); g.fillText(t, 0, 0); g.restore(); }); mono(g, w - 86 - 92, 86 + 92, 92); }]; }), draw: function (s) {
+        var G = mul(rz(-6), mul(rx(12 + s.my * 5), ry(-s.t * 11 - 24 + s.mx * 14 - s.go * 50 - (1 - ease(s.in)) * 90))), L = [], tone = [GOLD, [.17, .163, .152], [.62, .50, .32], [.30, .285, .262]]; for (var i = 0; i < n; i++) { var a = i * 360 / n, M = mul(G, ry(a)); L.push({ g: 0, M: M, at: to(M, [0, Math.sin(s.t * .5 + i * 1.6) * .05, .80 + (1 - ease(s.in)) * .8], [0, 0, -4.9]), tex: i, f0: tone[i % 4], ink: i % 2 ? [.93, .76, .47] : INK, deep: .9, dome: .3, fog: [4.4, 6.6, .72] }); } return L;
+      } };
+    },
+    radar: function (words) {
+      var spots = [[.42, 40], [.78, 95], [.60, 150], [.90, 205], [.35, 250], [.72, 292], [.86, 338], [.55, 12]]; return { size: 2.95, geo: [slab(2.5, 2.5, 1.25, .10, .03, 1, 48), ribbon(1, 0, .11, .035), ribbon(1, 0, .006, .012), ribbon(1 / 90, 0, .003, .985), slab(.055, .055, .0275, .05, .012, 1, 8)], tex: [[8192, 288, strip(words)]], draw: function (s) {
+        var G = mul(rz(-9), mul(rx(38 + s.my * 6 - s.go * 14), ry(s.mx * 8))), c = [0, -.02, -4.6], F = [3.6, 7, .5], turn = s.t * 42 + 60, S = function (M, k) { return [M[0] * k, M[1] * k, M[2] * k, M[3], M[4], M[5], M[6] * k, M[7] * k, M[8] * k]; }, up = ease(s.in), L = [];
+        L.push({ g: 0, M: S(G, .98), at: to(G, [0, -.05, 0], c), f0: [.050, .048, .044], fog: F }, { g: 1, M: S(mul(G, ry(-s.t * 5)), 1.29), at: c, tex: 0, f0: GOLD, ink: INK, rep: 2, band: 1, deep: 1.1, fog: F }); [.30, .60, .90].forEach(function (k) { L.push({ g: 2, M: S(G, k * up + .001), at: to(G, [0, .008, 0], c), f0: [.55, .44, .27], fog: F }); });
+        for (var i = 0; i < 22; i++) { var k = Math.pow(1 - i / 22, 1.7); L.push({ g: 3, M: S(mul(G, ry(turn - i * 4)), 1.18 * up + .001), at: to(G, [0, .004, 0], c), f0: mix([.050, .048, .044], [.80, .62, .36], k), fog: F }); }
+        spots.forEach(function (p) { var gone = (((turn - p[1]) % 360) + 360) % 360, k = s.quiet ? .8 : Math.exp(-gone / 95), a = p[1] * D; L.push({ g: 4, M: S(G, .8 + k * .9), at: to(G, [Math.sin(a) * p[0] * 1.15, .03, Math.cos(a) * p[0] * 1.15], c), f0: mix([.22, .18, .12], [1, .92, .72], k), body: [1.6, 1.25, .7], gloss: k * .7, fog: F }); }); return L;
       } };
     },
     tag: function (words, logo) {
