@@ -18,7 +18,7 @@
   <link rel="stylesheet" href="/assets/wmm-home.css?v=b2">
   <script type="module" src="/support-map/assets/wmm-support-search.mjs?v=20261225"></script>
   <script type="module" src="/support-map/assets/wmm-budget-tools.mjs"></script>
-<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token":"be4b1d11fe204beb8a948ad7e5971ebf"}'></script><!-- End Cloudflare Web Analytics --><link rel="stylesheet" href="/assets/wmm-contrast.css?v=1"></head>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token":"be4b1d11fe204beb8a948ad7e5971ebf"}'></script><!-- End Cloudflare Web Analytics --><link rel="stylesheet" href="/assets/wmm-contrast.css?v=1"><link rel="stylesheet" href="/assets/wmm-brand.css?v=1"><link rel="stylesheet" href="/assets/wmm-support.css?v=1"><script src="/assets/wmm-path.js?v=1" defer></script></head>
 <body><style id="wmm-gh-css">#resources{background:transparent!important}html body{background-color:#f6f6f5;background-image:url(/images/paper-white-wide.webp);background-size:cover;background-position:center;background-attachment:fixed}@media(max-width:760px){html body{background-image:url(/images/paper-white-tall.webp);background-attachment:scroll;background-size:100% auto;background-repeat:repeat-y}}
 .gh{position:sticky;top:0;z-index:1000;background:#0A0A0A;color:#fff;font-family:"WMM Nexon Lv1","NEXON Lv1 Gothic",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;box-sizing:border-box;width:100%}
 .gh *,.gf *{box-sizing:border-box}
@@ -52,7 +52,7 @@
   <a class="skip" href="#main">본문 바로가기</a>
   
 
-  <main id="main">
+  <main id="main" class="s">
     <section class="hero" id="home" aria-labelledby="home-heading">
       <div class="shell hero-in">
         <div class="hero-copy">
@@ -60,12 +60,11 @@
           <p class="lead">국내 지원사업부터 수출·해외 진출 지원, 해외 정부와 국제기구의 공모까지. 공고를 찾고, 심사위원이 읽는 순서로 사업계획서와 발표 자료를 만들고, 다음 단계 사업까지 준비합니다. 월드메이킹멤버스(WMM)가 한 팀으로 함께합니다.</p>
           <div class="hero-act"><a class="btn btn-seal" href="#support-search">지금 접수 중인 공고 보기</a><a class="btn btn-line-w" href="#request" data-inquiry-topic="사업계획서(한글 양식) 작성·검토">서류 준비 상담</a></div>
         </div>
-        <figure class="hero-pic">
-          <img src="/doors/wmm-team-photo.webp" alt="사업계획서를 함께 검토하는 사람들" width="1000" height="563" fetchpriority="high">
-        </figure>
+        <div class="s-spiral" aria-hidden="true" data-words="공고 확인|서류 평가|발표 평가|협약·수행|후속 사업"><img src="/media/earth/spiral.webp" width="1200" height="1300" alt="" fetchpriority="high"></div>
       </div>
       <div class="shell">
-        <ol class="route" aria-label="지원사업 진행 흐름">
+        <button class="s-still" type="button" aria-pressed="false"><span class="a">움직임 멈추기</span><span class="b">움직임 켜기</span></button>
+      <ol class="route" aria-label="지원사업 진행 흐름">
           <li><b>공고 확인</b><span>자격·마감·자부담</span></li>
           <li><b>서류 평가</b><span>사업계획서·별첨</span></li>
           <li><b>발표 평가</b><span>PPT·질의응답</span></li>
@@ -128,7 +127,7 @@
         </div>
 
         <div class="deliver">
-          <figure class="deliver-pic"><img src="/images/business-deliverables-photo.webp" alt="사업계획서와 도표 자료" width="1600" height="900" loading="lazy"></figure>
+          <figure class="deliver-pic"><picture><source type="image/avif" srcset="/media/earth/papers-900.avif 900w, /media/earth/papers-1500.avif 1500w" sizes="(max-width:860px) 100vw, 45vw"><img src="/media/earth/papers-900.webp" width="900" height="1125" alt="" loading="lazy" decoding="async"></picture></figure>
           <div class="deliver-list">
             <h3>제출할 그대로 만들어 드립니다</h3>
             <dl>
@@ -182,7 +181,7 @@
     </section>
 
     <section class="pitch" id="pitch" aria-labelledby="pitch-heading">
-      <div class="pitch-pic"><img src="/media/project-meeting-room-photo.webp" alt="회의실에서 발표를 듣는 사람들" width="1600" height="900" loading="lazy"></div>
+      <div class="pitch-pic" aria-hidden="true"><picture><source type="image/avif" srcset="/media/earth/audience-2000.avif 2000w, /media/earth/audience-3200.avif 3200w" sizes="max(100vw,110vh)"><img src="/media/earth/audience-2000.webp" width="2000" height="857" alt="" loading="lazy" decoding="async"></picture></div>
       <div class="shell pad pitch-in">
         <div class="pitch-copy">
           <h2 id="pitch-heading">발표 10분,<br>질문 5분에서 갈립니다.</h2>

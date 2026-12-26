@@ -1,0 +1,13 @@
+/* WMM 공통 디자인 토대 (2026-12-26): 색, 옆 여백, 머리·바닥, 단추. 새 디자인을 쓰는 모든 쪽이 이 파일을 함께 쓴다. */
+:root{--w-black:#12110F;--w-graph:#1E1C19;--w-gold:#E3C88F;--w-deep:#7D5A1E;--w-ink:#14120F;--w-soft:#F3F1EC;--w-mute:#55504A;--w-side:max(clamp(20px,4.4vw,72px),calc((100vw - 1640px)/2));--w-gap:clamp(88px,11vw,176px);--bar:64px}
+@media(max-width:1100px){:root{--bar:100px}}
+html body{background:#fff}
+body .gh{background:var(--w-black)}body .gh-in{max-width:none;padding-inline:var(--w-side)}body .gh-mnav{padding-inline:var(--w-side)!important;max-width:none}
+body .gh .gh-cta,body .gh .gh-cta span{color:var(--w-ink)!important}body .gh .gh-cta{background:var(--w-gold)}body .gh .gh-cta:is(:hover,:focus-visible){background:#F1DDB0}
+.w-btn{display:inline-flex;align-items:center;min-height:56px;padding:0 32px;border-radius:99px;background:var(--w-gold);color:var(--w-ink);font-weight:700;font-size:17px;text-decoration:none;transition:background .2s}.w-btn:is(:hover,:focus-visible){background:#F1DDB0}
+body .gf{background:var(--w-black)}body :is(.gf-in,.gf p){max-width:none;padding-inline:var(--w-side)}
+body .gs{background:var(--w-gold)!important;color:var(--w-ink);border:0;padding-block:clamp(72px,8vw,128px)}body .gs-in{max-width:none;padding-inline:var(--w-side)}
+body .gs h2{font-size:clamp(34px,5vw,80px);letter-spacing:-.045em;line-height:1.14}body .gs p{color:#2E271A;font-size:18px}
+body .gs-steps li{background:none;border:0;box-shadow:none;padding:10px 0}body .gs-steps li>b{background:var(--w-ink);color:var(--w-gold)}body .gs-steps strong{font-size:20px}body .gs-steps span{color:#2E271A}
+body .gs .gs-btn,body .gs .gs-btn span{background:var(--w-ink);color:#fff!important}body .gs .gs-btn:is(:hover,:focus-visible){background:#000}
+
