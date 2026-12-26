@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HAPPY NEW YEAR 2027 | WORLD MAKING MEMBERS</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="A new beginning, greater possibilities. New Year greetings for 2027 from Lee Duk Young, CEO of WORLD MAKING MEMBERS.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WORLD MAKING MEMBERS">
+<meta property="og:title" content="HAPPY NEW YEAR 2027">
+<meta property="og:description" content="A new beginning, greater possibilities. New Year greetings from Lee Duk Young, CEO. Tap to open.">
+<meta property="og:url" content="https://www.wmm-hoa.com/newyear/en/">
+<meta property="og:image" content="https://www.wmm-hoa.com/newyear/en/wmm-newyear-2027-en.jpg">
+<meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://www.wmm-hoa.com/newyear/en/">
+<link rel="icon" href="/images/wmm-mark-black.png">
+<meta name="theme-color" content="#0d0c0a">
+<script>
+/* 받은 카드의 이름은 주소의 # 뒤에만 있어 서버로 가지 않는다. 읽자마자 주소에서 지운다. */
+(function(){var h=location.hash.slice(1),k='wmm.ny',d='';try{if(h.indexOf('c=')===0){d=h.slice(2);sessionStorage.setItem(k,d);history.replaceState(null,'',location.pathname+'#card')}else if(h==='card')d=sessionStorage.getItem(k)||''}catch(e){d=h.indexOf('c=')===0?h.slice(2):''}
+/* 보내는 화면 주소(#send)가 그대로 전달돼도 받은 분에게는 카드가 보인다. 보내는 분은 기기마다 한 번만 연다. */
+var me=h==='sender';try{if(me){localStorage.setItem('wmm.ny.me','1');history.replaceState(null,'',location.pathname+'#send')}else if(h==='send')me=localStorage.getItem('wmm.ny.me')==='1'}catch(e){}
+window.NY={k:1,card:!me,ask:h==='send'&&!me,data:d};document.documentElement.className=me?'send':'recv'})();
+</script>
+<link rel="preload" as="font" type="font/woff2" href="/newyear/ny-bold.woff2" crossorigin>
+<link rel="stylesheet" href="/newyear/newyear.css?v=6">
+</head>
+<body>
+<main class="stage">
+  <section class="card" aria-live="polite">
+    <picture class="bg" aria-hidden="true"><source class="only-wide" media="(min-aspect-ratio:3/4)" srcset="/newyear/dawn-l.webp"><img src="/newyear/dawn-p.webp" alt="" fetchpriority="high"></picture>
+    <i class="glow" aria-hidden="true"></i><i class="veil" aria-hidden="true"></i><canvas class="dust" aria-hidden="true"></canvas>
+    <img class="seal" src="/newyear/seal.webp" width="300" height="294" alt="WMM WORLD MAKING MEMBERS">
+    <p class="to" hidden></p>
+    <div class="num" role="img" aria-label="2027"><img src="/newyear/num-900.webp" srcset="/newyear/num-900.webp 900w, /newyear/num-1600.webp 1600w" sizes="(min-aspect-ratio:3/4) 42vw, 80vw" width="900" height="307" alt=""><i></i></div>
+    <div class="words"><p class="hny">HAPPY NEW YEAR 2027</p><h1></h1><p class="msg m1"></p><p class="msg m2"></p><p class="wish"></p><div class="from"><p class="who"></p><p class="co">WORLD MAKING MEMBERS Co., Ltd.</p><p class="tag">Connecting the World, Creating the Future Together.</p></div>
+      <div class="go"><a class="btn home" href="https://www.wmm-hoa.com/">Visit the WMM website</a><a class="open" href="#sender" hidden>보내는 화면 열기</a></div></div>
+  </section>
+  <form class="panel" autocomplete="off">
+    <a class="top" href="/"><img src="/newyear/seal.webp" width="300" height="294" alt=""><span>WORLD MAKING MEMBERS</span></a>
+    <h2>대표 새해 인사 보내기</h2>
+    <p class="lead">받는 분 성함만 적고 보내시면 됩니다. 비워 두면 성함 없이 갑니다.</p>
+    <label for="f-to">받는 분</label><input id="f-to" maxlength="20" placeholder="예: 김하늘 대표님" enterkeyhint="done">
+    <fieldset><legend>언어</legend><div class="kinds"></div></fieldset>
+    <button class="btn send" type="submit">카카오톡으로 보내기</button>
+    <button class="line copy" type="button">카드 주소만 복사</button>
+    <p class="say" role="status"></p>
+    <p class="note">이름은 카드 주소에만 담기고 따로 저장하지 않습니다.</p>
+  </form>
+</main>
+<script src="/newyear/newyear.js?v=8"></script>
+</body>
+</html>

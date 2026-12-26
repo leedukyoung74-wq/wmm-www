@@ -6,7 +6,7 @@ var KIND=[
 var $=function(q){return document.querySelector(q)},root=document.documentElement,recv=NY.card;
 var clean=function(s,n){return String(s==null?'':s).replace(/[\u0000-\u001f\u007f\u200b-\u200f\u202a-\u202e\u2066-\u2069<>]/g,'').replace(/https?:|www\.|\/\//gi,'').replace(/\s+/g,' ').trim().slice(0,n)};
 function enc(o){return btoa(unescape(encodeURIComponent(JSON.stringify([o.k,o.t])))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')}
-function dec(s){try{var a=JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));return{k:a[0]===1?1:0,t:clean(a[1],20)}}catch(e){return{k:0,t:''}}}
+function dec(s){try{var a=JSON.parse(decodeURIComponent(escape(atob(s.replace(/-/g,'+').replace(/_/g,'/')))));return{k:a[0]===1?1:0,t:clean(a[1],20)}}catch(e){return{k:NY.k||0,t:''}}}
 function toLine(t,en){return en?'Dear '+t:/께$/.test(t)?t:/(님|분|여러분)$/.test(t)?t+'께':/(대표|회장|사장|부사장|전무|상무|이사|부장|차장|과장|대리|팀장|실장|원장|소장|교수|박사|선생|변호사|회계사|목사|위원|위원장|의원|장관|대사|감독|작가|기자)$/.test(t)?t+'님께':t+' 님께'}
 function draw(o){var K=KIND[o.k],en=!!K.en,t=$('.to');$('.card').lang=en?'en':'ko';$('.words h1').textContent=K.h;$('.m1').textContent=K.m[0];$('.m2').textContent=K.m[1];$('.wish').textContent=K.w;$('.who').textContent=K.f;
  t.hidden=!o.t;t.textContent=o.t?toLine(o.t,en):'';$('.home').textContent=en?'Visit the WMM website':'WMM 홈페이지 들어가기';$('.home').href='https://www.wmm-hoa.com/'+(en?'?lang=en':'')}
