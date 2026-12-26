@@ -1,9 +1,9 @@
-/* 목차 지도: 위쪽 목차를 누르면 그 목차의 모든 내용이 지구에서 뻗어 나온 빛의 길로 펼쳐진다. wmm-map.js 와 함께 쓴다. */
+/* 목차 지도: '한국 정부지원사업'을 누르면 그 모든 내용이 지구에서 뻗어 나온 빛의 길로 펼쳐진다. wmm-map.js 와 함께 쓴다. */
 .wm{--g:#E3C88F;border:0;padding:0;margin:0;width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;background:#0d0c0a;color:#fff;font-family:"WMM Nexon Lv1","NEXON Lv1 Gothic","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow:hidden;word-break:keep-all}
 .wm[open]{display:flex;flex-direction:column;animation:wm-in .35s both}.wm::backdrop{background:#0d0c0a}.wm *{box-sizing:border-box}.wm a{color:inherit;text-decoration:none}
 .wm-top{flex:none;display:flex;align-items:center;gap:18px;padding:0 max(clamp(20px,4.4vw,72px),env(safe-area-inset-right,0px)) 0 max(clamp(20px,4.4vw,72px),env(safe-area-inset-left,0px));min-height:72px}
 .wm-tabs{display:flex;gap:clamp(18px,2vw,34px);overflow-x:auto;scrollbar-width:none;flex:1;min-width:0}.wm-tabs::-webkit-scrollbar{display:none}
-.wm-tabs button{flex:none;background:none;border:0;border-bottom:2px solid transparent;color:#CFC8BA;font:inherit;font-size:16px;min-height:44px;padding:0 2px;cursor:pointer}.wm-tabs button:hover{color:#fff}.wm-tabs [aria-selected=true]{color:var(--g);border-color:var(--g);font-weight:700}
+.wm-tabs a{flex:none;display:flex;align-items:center;border-bottom:2px solid transparent;font-size:16px;min-height:44px;padding:0 2px}.wm .wm-tabs a{color:#CFC8BA}.wm .wm-tabs a:hover{color:#fff}.wm .wm-tabs [aria-current]{color:var(--g);border-color:var(--g);font-weight:700}
 .wm-x{flex:none;background:none;border:0;color:#fff;font:inherit;font-size:16px;font-weight:700;min-height:44px;padding:0 0 0 14px;cursor:pointer}
 .wm :is(a,button):focus-visible{outline:2px solid #fff;outline-offset:4px}
 .wm-body{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:6px max(20px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px))}
