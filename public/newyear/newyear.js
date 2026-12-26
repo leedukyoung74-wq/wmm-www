@@ -16,7 +16,7 @@ else{
  $('.only-wide').remove();var box=$('.kinds');KIND.forEach(function(K,i){var l=document.createElement('label'),r=document.createElement('input'),s=document.createElement('span');r.type='radio';r.name='kind';r.value=i;r.checked=!i;s.textContent=K.n;l.append(r,s);box.append(l)});
  var read=function(){now={k:+document.querySelector('.kinds input:checked').value,t:clean($('#f-to').value,20)};draw(now)};
  $('.panel').addEventListener('input',function(){read();$('.say').textContent=''});read();
- var link=function(){return location.origin+'/newyear/?v=2#c='+enc(now)},say=function(s){$('.say').textContent=s};
+ var link=function(){return location.origin+'/newyear/?v=3#c='+enc(now)},say=function(s){$('.say').textContent=s};
  var words=function(){var K=KIND[now.k];return(now.t?toLine(now.t,K.en)+'\n':'')+'HAPPY NEW YEAR 2027\n'+K.h+'\n'+K.w+'\n'+K.f};
  var copy=function(s){if(navigator.clipboard&&navigator.clipboard.writeText)return navigator.clipboard.writeText(s).catch(function(){return old(s)});return old(s)};
  var old=function(s){return new Promise(function(ok,no){var a=document.createElement('textarea');a.value=s;a.style.cssText='position:fixed;opacity:0';document.body.append(a);a.select();var r=document.execCommand('copy');a.remove();r?ok():no()})};
