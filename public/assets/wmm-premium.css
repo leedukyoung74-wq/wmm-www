@@ -1,0 +1,143 @@
+/* WMM premium design system — phase 1.
+   Original compass, copy, routes, data and form behavior are unchanged.
+   This reversible layer is loaded only on the corporate and support homepages. */
+:root {
+  --wmm-champagne:#E6CA8E;
+  --wmm-gold:#A47B36;
+  --wmm-obsidian:#171615;
+  --wmm-ivory:#FAF9F6;
+  --wmm-frame:#e6e0d5;
+  --wmm-shadow:0 18px 48px rgba(25,21,15,.07);
+}
+html .gh {background:#181716;box-shadow:0 1px 0 rgba(230,202,142,.24)}
+html .gh-in {max-width:1320px}
+html .gh-cta {background:#E6CA8E;color:#191610;border:1px solid #F5E4BA;box-shadow:0 4px 18px rgba(0,0,0,.15)}
+html .gh-cta:is(:hover,:focus-visible) {background:#F4DFAC;color:#171411}
+html .gh-lang {border-color:rgba(230,202,142,.48)}
+html .gh a:focus-visible,html .hub a:focus-visible,html .hero a:focus-visible,html .rule a:focus-visible,html .net a:focus-visible {outline:3px solid #F5DFA8;outline-offset:4px}
+html .gf {background:#181716;border-top:1px solid rgba(230,202,142,.34)}
+main .shell {max-width:1320px}
+main .pad {padding-block:clamp(64px,8vw,112px)}
+/* Preserve the reference: precisely four quadrants and the central WMM insignia.
+   The existing grey paper texture is retained, with local illumination. */
+html main>.hub {
+  background-color:#393837!important;
+  background-image:radial-gradient(ellipse at 50% 48%,rgba(196,162,94,.17) 0%,transparent 46%),linear-gradient(180deg,rgba(18,17,16,.26),rgba(18,17,16,.46)),url(/images/wmm-paper-gray.webp)!important;
+}
+main>.hub::before {background:radial-gradient(ellipse at 50% 55%,rgba(230,202,142,.10),transparent 50%)}
+main>.hub .hub-head {padding-top:clamp(42px,6vw,78px)}
+main>.hub .name-en {color:#F1DBAB;letter-spacing:.28em;font-size:12px}
+main>.hub h1 {font-size:clamp(32px,4.4vw,60px);letter-spacing:-.045em;line-height:1.15;margin-top:17px}
+main>.hub .lead {margin-top:18px;color:#F2F0EB;line-height:1.65;font-size:clamp(15px,1.5vw,18px)}
+main>.hub .compass {gap:22px 34px;padding-block:38px 68px}
+main>.hub .quad {
+  border:1px solid rgba(230,202,142,.31);
+  border-radius:19px;
+  background:linear-gradient(145deg,rgba(68,66,61,.98),rgba(48,46,44,.96));
+  box-shadow:0 12px 32px rgba(0,0,0,.20),inset 0 1px rgba(255,255,255,.06);
+  padding:24px 26px;
+  transition:box-shadow .2s,border-color .2s;
+}
+main>.hub .quad:hover {border-color:rgba(230,202,142,.72);box-shadow:0 15px 34px rgba(0,0,0,.25)}
+main>.hub .quad h2 {font-size:clamp(20px,2vw,26px);letter-spacing:-.035em;flex-wrap:wrap;gap:4px 12px;padding-bottom:14px;margin-bottom:3px;border-bottom-color:rgba(230,202,142,.22)}
+main>.hub .quad h2 small {color:#F1DBAB;letter-spacing:.18em}
+main>.hub .quad a,main>.hub .quad .soon {padding-block:12px;min-height:54px;border-bottom-color:rgba(255,255,255,.12)}
+main>.hub .quad a::after {top:12px;color:#F1DBAB}
+main>.hub .quad a:hover b {color:#FFF1D1}
+main>.hub .quad b {font-size:clamp(16px,1.55vw,18px);line-height:1.4}
+html main>.hub .quad span {color:#E3E0D8;font-size:14px;line-height:1.5;margin-top:5px}
+main>.hub .quad em {color:#1B1710;background:#E6CA8E}
+main>.hub .core {filter:drop-shadow(0 0 22px rgba(230,202,142,.17))}
+main>.hub .core img {width:61%;opacity:1}
+main>.hub .core::before {inset:12%;border-color:rgba(230,202,142,.47);box-shadow:0 0 30px rgba(230,202,142,.11),inset 0 0 28px rgba(230,202,142,.09)}
+main>.hub .core .ring text {fill:#F1DBAB}
+main>.hub .facts {background:#FAF9F6;border-top:1px solid #dfd3ba;border-bottom:1px solid #e6e0d5}
+main>.hub .facts b {font-size:clamp(23px,3vw,36px);color:#33291b}
+main>.hub .facts span {color:#514c42}
+main .head h2 {letter-spacing:-.045em;line-height:1.22}
+main .head p {line-height:1.75}
+main>.who {background:#FAF9F6}
+main .who-grid a,main .fut-grid>div {
+  border-radius:16px;border:1px solid #e3dcd0;background:#fff;box-shadow:var(--wmm-shadow);
+  padding:clamp(22px,2.4vw,32px)
+}
+main .who-grid a:hover {border-color:#A47B36;box-shadow:0 16px 40px rgba(65,48,22,.12)}
+main .who-grid b,main .fut-grid b {line-height:1.35}
+main .who-grid span {color:#76501d}
+main .who-grid small {color:#76501d}
+main>.net {
+  position:relative;isolation:isolate;
+  background:linear-gradient(100deg,rgba(18,20,22,.94),rgba(18,20,22,.84)),url(/media/port-poster.jpg) center 47%/cover no-repeat;
+}
+main>.net .net-grid {border-top:1px solid rgba(230,202,142,.58)}
+main>.net .net-grid h3 {color:#F1DBAB}
+main>.net .net-grid li {color:#F0F0EE}
+main>.fut {background:#F0EDE7}
+main .fut-grid>div {border-top:3px solid #A47B36}
+main>.letter {background:#FAF9F6}
+main .letter-in {gap:clamp(32px,6vw,90px)}
+main .ceo {width:min(320px,80%)}
+main .ceo img {border-radius:8px 8px 0 0;border-color:#A47B36}
+main>.rule {background:linear-gradient(115deg,#24211c,#171615)}
+main>.rule .rules {border-top-color:rgba(230,202,142,.4)}
+main .gc-pics img,main .gc-pics .doc img {border-radius:8px}
+main>.hist {background:#F0EDE7}
+/* Support centre: same visual vocabulary, without touching search or forms. */
+html main>section#home.hero {
+  background-color:#24211d!important;
+  background-image:radial-gradient(ellipse at 85% 35%,rgba(214,178,103,.16),transparent 50%),linear-gradient(120deg,rgba(22,20,17,.72),rgba(27,24,20,.36)),url(/images/wmm-paper-gray.webp)!important;
+}
+main>#home.hero .hero-in {gap:clamp(30px,5vw,72px);padding-block:clamp(46px,6vw,86px) 55px}
+main>#home.hero h1 {font-size:clamp(36px,5vw,72px);line-height:1.13;letter-spacing:-.04em}
+main>#home.hero .lead {color:#F2F0EA}
+main>#home.hero .hero-pic {border-radius:14px;border:1px solid rgba(230,202,142,.56);box-shadow:0 22px 56px rgba(0,0,0,.28);aspect-ratio:16/11}
+main>#home.hero .btn-seal {background:#E6CA8E;color:#181611;border-color:#E6CA8E}
+main>#home.hero .btn-seal:hover {background:#F4DFAC}
+main>#home.hero .route li:first-child::before {background:#E6CA8E;border-color:#E6CA8E}
+main>#home.hero .route li:first-child {border-top-color:#E6CA8E}
+main>.find {background:#F2EFE9}
+main .search,main .notice-card,main .ask-form,main .gl-col,main .spend>div {border:1px solid #e4ded2;border-radius:15px;box-shadow:var(--wmm-shadow)}
+main .notice-card {border-top:2px solid #C2A368}
+main .notice-card h3 {letter-spacing:-.02em}
+main .deliver-pic,main .pitch-pic {border-radius:12px;overflow:hidden}
+main .rw,main .gl-prep {border-radius:15px}
+@media (min-width:1061px) {
+  main>.hub .compass {grid-template-columns:minmax(0,1fr) clamp(240px,22vw,315px) minmax(0,1fr)}
+}
+@media (max-width:1060px) {
+  main>.hub .compass {gap:18px;padding-block:28px 48px}
+  main>.hub .core {width:210px}
+}
+@media (max-width:860px) {
+  main>.hub .quad {padding:20px}
+  main>#home.hero .hero-in {padding-block:42px 40px;gap:32px}
+  main>.net {background-position:60% center}
+}
+@media (max-width:640px) {
+  main>.hub .hub-head {padding-top:40px}
+  main>.hub .compass {gap:14px;padding-block:22px 38px}
+  main>.hub .core {width:170px}
+  main>.hub .quad {padding:21px}
+  main>.hub .quad a,main>.hub .quad .soon {padding-block:11px}
+  main>.hub .facts li {padding-block:20px}
+}
+@media (prefers-reduced-motion:reduce) {
+  main>.hub .core .ring {animation:none}
+  main>.hub .quad,main .who-grid a {transition:none}
+  main .who-grid a:hover {transform:none}
+}
+
+/* Motion is decorative only: no layout shifts, no flashing, no paid runtime. */
+@media (prefers-reduced-motion:no-preference) {
+  main>.hub::before {animation:wmm-ambient 9s ease-in-out infinite alternate}
+  main>.hub .core .ring {animation:spin 48s linear infinite}
+  main>.hub .core img {animation:wmm-insignia 7s ease-in-out infinite alternate}
+  main>.hub .quad a {transition:color .2s,background-color .2s}
+  main>.hub .quad a:hover {background-color:rgba(230,202,142,.045)}
+  main>.hub .quad {transition:box-shadow .25s,border-color .25s,transform .25s}
+  main>.hub .quad:hover {transform:translateY(-2px)}
+  main>#home.hero .hero-pic img {transition:transform .65s cubic-bezier(.2,.7,.3,1)}
+  main>#home.hero .hero-pic:hover img {transform:scale(1.025)}
+  @keyframes wmm-ambient {from{opacity:.55}to{opacity:1}}
+  @keyframes wmm-insignia {from{filter:drop-shadow(0 0 5px rgba(230,202,142,.12))}to{filter:drop-shadow(0 0 15px rgba(230,202,142,.36))}}
+}
