@@ -9,7 +9,7 @@ const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:' && /(^|\.)
 const labels=['서울','경기','인천','강원','충북','충남','세종','대전','전북','전남','광주','경북','대구','경남','울산','부산','제주'];
 const markers=[
  ['서울',127.000,37.572,-31,-17],['경기',127.46,37.40,18,7],['인천',126.62,37.45,-39,12],['강원',128.18,37.82,16,-11],
- ['충북',127.67,36.75,18,-10],['충남',126.82,36.52,-37,-10],['세종',127.30,36.48,15,-26],['대전',127.39,36.34,15,17],
+ ['충북',127.67,36.75,18,-10],['충남',126.82,36.52,-37,-10],['세종',127.26,36.56,-12,-9],['대전',127.39,36.34,15,17],
  ['전북',127.06,35.74,-33,-6],['전남',126.72,34.82,-32,12],['광주',126.87,35.16,18,-19],['경북',128.68,36.27,18,-5],
  ['대구',128.59,35.87,18,17],['경남',128.20,35.26,21,-3],['울산',129.31,35.52,17,-10],['부산',129.06,35.19,23,19],['제주',126.51,33.49,22,-10]
 ];
@@ -40,7 +40,7 @@ const filterData=(ignoreRegion=false)=>$state.items.filter(x=>{
  });
 function dropdown(id,values,anyLabel){let s=$(id),existing=s.value;s.innerHTML='';let o=E('option','',anyLabel);o.value='전체';s.append(o);values.forEach(v=>{let e=E('option','',v);e.value=v;s.append(e)});s.value=values.includes(existing)?existing:'전체'}
 function setupDropdowns(){dropdown('wr-region',labels,'전국 · 전체');let inds=[...new Set($state.items.flatMap(x=>x.industry.split('·')))].sort((a,b)=>a.localeCompare(b,'ko'));dropdown('wr-industry',inds,'모든 산업군');let ts=[...new Set($state.items.flatMap(x=>x.target.split('·')))].sort((a,b)=>a.localeCompare(b,'ko'));dropdown('wr-target',ts,'모든 대상')}
-const projection=(lat,lon)=>[(lon-125)/5.8*520,(39.2-lat)/6.25*620];
+const projection=(lat,lon)=>[260+(lon-127.1)*80.3,(39.1-lat)*99.2];
 const ns='http://www.w3.org/2000/svg';const SVG=(tag,attrs)=>{let e=document.createElementNS(ns,tag);Object.entries(attrs||{}).forEach(([k,v])=>e.setAttribute(k,String(v)));return e};
 function mapView(){let svg=$('wr-svg');let width=520/$state.zoom,height=620/$state.zoom;let cx=$state.center[0],cy=$state.center[1];svg.setAttribute('viewBox',`${Math.max(0,Math.min(520-width,cx-width/2))} ${Math.max(0,Math.min(620-height,cy-height/2))} ${width} ${height}`)}
 function drawMap(){let group=$('wr-map-points');group.replaceChildren();let counts={};const mapRows=filterData(true);labels.forEach(n=>counts[n]=mapRows.filter(x=>x.region===n).length);
